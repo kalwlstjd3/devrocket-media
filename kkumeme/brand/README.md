@@ -69,4 +69,4 @@ CEO 2026-12-09 결정: 한국어·외국어 화면 모두 이 로고 하나로 �
 | `og-default-pixel.png` | 한국어 공유 이미지 1200×628. 로고 + 「내 마음대로 꾸미고 공유하기」(Noto Sans CJK 래스터화) |
 | `og-default-pixel-en.png` | 외국어 공유 이미지 1200×628. 로고 + 「Make it yours. Share your world.」 |
 
-도트 칸 크기: x-높이 7칸·획 2칸. 작은 크기(높이 30px 이하)에서는 `shape-rendering="crispEdges"` 를 유지할 것. 기존 파일은 지우지 않는다.
+도트 칸 크기: x-높이 7칸·획 2칸, 글자 사이·m 안쪽 틈 2칸, k 는 직각 팔(2026-12-09 CEO 수정 확정 — 1칸 틈·대각선 k 는 「징그럽다」는 피드백으로 폐기). 작은 크기(높이 30px 이하)에서는 `shape-rendering="crispEdges"` 를 유지할 것. 기존 파일은 지우지 않는다.
