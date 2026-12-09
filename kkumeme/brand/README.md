@@ -56,3 +56,17 @@ SVG 렌더링과 파일별 id 중복 없음, favicon.svg의 미사용 정의 제
 | `logo-horizontal-en.svg` | 눈 스티커 아이콘 + kkumeme 워드마크, 투명 배경. 워드마크는 둥근 끝 선(stroke 50, `#493165`)으로 그린 경로, 외부 글꼴 없음. `aria-label="kkumeme"` |
 | `logo-horizontal-en.png` | 같은 로고 1776×360 투명 PNG |
 | `og-default-en.png` | 외국어 홈 공유 이미지 1200×628. 영문 로고 + 「Make it yours. Share your world.」 + kkume.me(글자는 Inter 로 래스터화) |
+
+## 도트 kkume.me 로고 (2026-12-09, LLM클코) — 정식 로고
+
+CEO 2026-12-09 결정: 한국어·외국어 화면 모두 이 로고 하나로 통일(기존 둥근 「꾸밈」·「kkumeme」 워드마크 대체). 이유: 같은 이름의 다른 서비스와 글꼴이 비슷하게 보임, 해외 사용자에게 이름 = 주소, 미니미 도트 세계관과 일치. 눈 스티커 아이콘·색은 그대로.
+
+| 파일 | 용도 |
+|---|---|
+| `logo-horizontal-pixel.svg` | 눈 스티커 아이콘 + 도트 kkume.me 워드마크, 투명 배경. 워드마크는 칸(cell) 경로, 외부 글꼴 없음. 점은 노란 스티커 점(`#FFDE73` + `#493165` 테두리). `aria-label="kkume.me"`. id 는 `kkl-y`·`kkl-p` |
+| `logo-horizontal-pixel.png` | 같은 로고 1456px 폭 투명 PNG |
+| `wordmark-pixel.svg` | 워드마크만(아이콘 없음) |
+| `og-default-pixel.png` | 한국어 공유 이미지 1200×628. 로고 + 「내 마음대로 꾸미고 공유하기」(Noto Sans CJK 래스터화) |
+| `og-default-pixel-en.png` | 외국어 공유 이미지 1200×628. 로고 + 「Make it yours. Share your world.」 |
+
+도트 칸 크기: x-높이 7칸·획 2칸. 작은 크기(높이 30px 이하)에서는 `shape-rendering="crispEdges"` 를 유지할 것. 기존 파일은 지우지 않는다.
