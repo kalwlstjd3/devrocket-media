@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<g fill="none" stroke="#3b2618" stroke-width="44" stroke-linecap="round">
+<path d="M256 76 V436 M100 166 L412 346 M100 346 L412 166"/>
+<path d="M216 116 l40 40 40 -40 M216 396 l40 -40 40 40 M120 222 l54 -14 -14 -54 M392 290 l-54 14 14 54 M120 290 l54 14 -14 54 M392 222 l-54 -14 14 -54"/></g>
+<g fill="none" stroke="#f7fbff" stroke-width="24" stroke-linecap="round">
+<path d="M256 76 V436 M100 166 L412 346 M100 346 L412 166"/>
+<path d="M216 116 l40 40 40 -40 M216 396 l40 -40 40 40 M120 222 l54 -14 -14 -54 M392 290 l-54 14 14 54 M120 290 l54 14 -14 54 M392 222 l-54 -14 14 -54"/></g>
+</svg>
