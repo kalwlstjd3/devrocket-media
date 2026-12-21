@@ -1,6 +1,5 @@
-# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-21 10:30 KST)
+# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-21 11:40 KST)
 # 원본이 열리면 원본을 우선 사용하세요. 이 사본은 원본을 못 여는 AI를 위한 것이에요.
-
 # 꾸밈 · kkumeme
 
 > 내 마음대로 꾸미고 공유하기
@@ -11,8 +10,9 @@
 [🎄 Open your snowy Christmas card](link)
 I added a tree and falling snow. You can edit the text and decorations in kkumeme. This editor link works for 24 hours.
 꾸밈 문서 v2를 만들고 먼저 편집 링크를 주세요. MCP를 쓸 수 있으면 create_draft_link의 editorUrl을 그대로 줍니다.
-도구가 없으면 JSON을 encodeURIComponent로 인코딩해서 https://kkume.me/ai/open#j= 뒤에 붙이세요. 공식: https://kkume.me/ai/open#j= + encodeURIComponent(JSON.stringify(document))
-편집기에 ‘파일 불러오기’라는 메뉴는 없습니다. 편집기 메뉴를 안내하지 마세요. 링크 생성이 어렵거나 #부터 8192자를 넘으면 JSON을 주고 https://kkume.me/ai 의 ‘AI가 준 내용 붙여넣기’ 칸에 붙여넣거나 .json 파일을 선택한 뒤 ‘편집기에서 열기’를 누르도록 안내하세요.
+POST 도구가 없으면 https://kkume.me/ai/open#z= + base64url(deflate-raw(UTF-8(JSON.stringify(document))))로 주세요. #부터 최대 16384자입니다.
+압축할 수 없으면 JSON을 encodeURIComponent로 인코딩해서 https://kkume.me/ai/open#j= 뒤에 붙이세요. 공식: https://kkume.me/ai/open#j= + encodeURIComponent(JSON.stringify(document))
+편집기에 ‘파일 불러오기’라는 메뉴는 없습니다. 편집기 메뉴를 안내하지 마세요. 링크 생성이 어렵거나 길이 제한(#j=는 #부터 8192자)을 넘으면 JSON을 주고 https://kkume.me/ai 의 ‘AI가 준 내용 붙여넣기’ 칸에 붙여넣거나 .json 파일을 선택한 뒤 ‘편집기에서 열기’를 누르도록 안내하세요.
 주소에 문서 전체가 남으니 개인정보를 넣지 마세요. 아래 예시 대신 요청받은 문서를 인코딩하세요.
 짧은 문서 링크 예시: https://kkume.me/ai/open#j=%7B%22version%22%3A2%2C%22title%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22pages%22%3A%5B%7B%22id%22%3A%22home%22%2C%22name%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22width%22%3A1280%2C%22height%22%3A840%2C%22background%22%3A%22%23f5efe4%22%2C%22pattern%22%3A%22none%22%2C%22effect%22%3A%22snow%22%2C%22elements%22%3A%5B%7B%22id%22%3A%22title%22%2C%22type%22%3A%22text%22%2C%22x%22%3A420%2C%22y%22%3A70%2C%22width%22%3A440%2C%22height%22%3A152%2C%22rotation%22%3A0%2C%22content%22%3A%22Merry%5CnChristmas%22%2C%22src%22%3A%22%22%2C%22href%22%3A%22%22%2C%22color%22%3A%22%238b2331%22%2C%22background%22%3A%22transparent%22%2C%22borderColor%22%3A%22%233d3a35%22%2C%22borderWidth%22%3A0%2C%22radius%22%3A0%2C%22fontSize%22%3A54%2C%22fontFamily%22%3A%22gowun-batang%22%2C%22fontWeight%22%3A%22700%22%2C%22align%22%3A%22center%22%2C%22opacity%22%3A1%2C%22animation%22%3A%22none%22%2C%22shape%22%3A%22rectangle%22%2C%22fit%22%3A%22cover%22%2C%22locked%22%3Afalse%2C%22group%22%3Anull%7D%5D%7D%5D%7D
 
@@ -56,6 +56,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - 글 상자 크기: 폭은 가장 긴 줄의 글자 수 × fontSize(영문·숫자·공백은 0.6배) 이상, 높이는 줄 수 × fontSize × 1.4 이상으로 넉넉히 잡습니다.
 - 겹침: 글끼리, 글과 이모지가 겹치지 않게 둡니다. 겹쳐도 되는 것은 글 뒤에 깔린 상자(shape)와, 사진 자리의 shape + 「＋ 사진」 글 묶음뿐입니다.
 - 장식: 이모지·작은 도형 장식은 모서리와 빈 곳에 둡니다. 제목과 본문 위에 올리지 않고, 한 페이지에 3~6개 정도로 줄입니다.
+- 탭: 여러 장일 때 탭·메뉴는 type link + href page:<id>로 만드세요. id는 이동할 장의 실제 id입니다.
 
 ### 예시 문서 목록
 
@@ -72,7 +73,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 ### 결과를 건네는 방법 (되는 것 하나만, 위에서부터)
 
 1. HTTP POST를 보낼 수 있거나 https://kkume.me/mcp 가 MCP로 연결돼 있으면: 아래 규칙대로 만든 문서를 create_draft_link로 보내고, 돌아온 editorUrl 전체를 #draft= 뒤의 값까지 한 글자도 바꾸지 말고 링크로 줍니다.
-2. POST 도구가 없으면 https://kkume.me/ai/open#j= 뒤에 encodeURIComponent(JSON.stringify(document))를 붙여 클릭 가능한 링크로 주세요. 또는 #d= 뒤에 같은 JSON의 UTF-8 바이트를 base64url로 인코딩해 붙입니다. #부터 최대 8192자입니다. 사용자가 ‘편집기에서 열기’를 누르면 전송됩니다.
+2. POST 도구가 없으면 https://kkume.me/ai/open#z= + base64url(deflate-raw(UTF-8(JSON.stringify(document))))로 주세요. #부터 최대 16384자입니다. 압축이 어려우면 https://kkume.me/ai/open#j= 뒤에 encodeURIComponent(JSON.stringify(document))를 붙여 클릭 가능한 링크로 주세요. 또는 #d= 뒤에 같은 JSON의 UTF-8 바이트를 base64url로 인코딩해 붙입니다. #부터 최대 8192자입니다. 사용자가 ‘편집기에서 열기’를 누르면 전송됩니다.
 링크 주소 자체에 문서가 포함되어 24시간 뒤에도 원문을 읽을 수 있습니다. 민감한 정보는 넣지 마세요. 반드시 요청 문서를 인코딩하고 예시 주소를 그대로 돌려주지 마세요.
 3. 링크 생성이 어렵거나 너무 길면 JSON 코드블록 또는 UTF-8 .json 파일을 주고 [답변 붙여넣기](https://kkume.me/ai)에서 붙여넣거나 파일을 선택해 편집기에서 열도록 안내합니다. 이 경로의 초안은 200 KiB 이하입니다. 더 크면 문서를 줄이세요.
 실행형 Canvas나 아티팩트가 요청되면 [AI 제작 가이드](https://kkume.me/ai)의 폼도 쓸 수 있습니다. 사용자 클릭 없이 자동 전송하지 않습니다.
@@ -101,7 +102,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - x(-10000~10000), y(-10000~50000), width(16~5000), height(16~10000), rotation(도, -3600~3600): 숫자
 - content: 보이는 글(줄바꿈은 \n). emoji는 글자 하나(예: "🎀", "★"). shape는 ""
 - src: 등록된 사진 프레임 drawing만 /frames/{id}.v1.webp, 나머지는 ""
-- href: link 요소는 https:// 주소, 나머지는 ""
+- href: link 요소는 https:// 주소 또는 page:<id>, 나머지는 ""
 - color, background, borderColor: 색 · borderWidth: 0~30 · radius: 0~1000
 - 글 상자는 fontSize × 글자 수 × 0.6 이상 폭, 줄 수 × fontSize × 1.4 이상 높이로 만드세요. 한글은 글자당 fontSize만큼, 줄바꿈과 테두리만큼 여유를 두세요.
 - fontSize: 8~400 · fontWeight: 문자열 "300", "400", "700", "900" 중 하나(숫자 400이나 "bold"는 안 됩니다)
