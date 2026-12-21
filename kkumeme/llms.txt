@@ -1,0 +1,208 @@
+# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-21 10:30 KST)
+# 원본이 열리면 원본을 우선 사용하세요. 이 사본은 원본을 못 여는 AI를 위한 것이에요.
+
+# 꾸밈 · kkumeme
+
+> 내 마음대로 꾸미고 공유하기
+
+완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 예시 [🎄 {카드 이름} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
+[🎄 눈이 내리는 크리스마스 카드 열기](링크)
+트리와 눈발을 넣었어요. 꾸밈에서 문구와 장식을 직접 바꿀 수 있어요. 이 편집 링크는 24시간 동안 열려요.
+[🎄 Open your snowy Christmas card](link)
+I added a tree and falling snow. You can edit the text and decorations in kkumeme. This editor link works for 24 hours.
+꾸밈 문서 v2를 만들고 먼저 편집 링크를 주세요. MCP를 쓸 수 있으면 create_draft_link의 editorUrl을 그대로 줍니다.
+도구가 없으면 JSON을 encodeURIComponent로 인코딩해서 https://kkume.me/ai/open#j= 뒤에 붙이세요. 공식: https://kkume.me/ai/open#j= + encodeURIComponent(JSON.stringify(document))
+편집기에 ‘파일 불러오기’라는 메뉴는 없습니다. 편집기 메뉴를 안내하지 마세요. 링크 생성이 어렵거나 #부터 8192자를 넘으면 JSON을 주고 https://kkume.me/ai 의 ‘AI가 준 내용 붙여넣기’ 칸에 붙여넣거나 .json 파일을 선택한 뒤 ‘편집기에서 열기’를 누르도록 안내하세요.
+주소에 문서 전체가 남으니 개인정보를 넣지 마세요. 아래 예시 대신 요청받은 문서를 인코딩하세요.
+짧은 문서 링크 예시: https://kkume.me/ai/open#j=%7B%22version%22%3A2%2C%22title%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22pages%22%3A%5B%7B%22id%22%3A%22home%22%2C%22name%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22width%22%3A1280%2C%22height%22%3A840%2C%22background%22%3A%22%23f5efe4%22%2C%22pattern%22%3A%22none%22%2C%22effect%22%3A%22snow%22%2C%22elements%22%3A%5B%7B%22id%22%3A%22title%22%2C%22type%22%3A%22text%22%2C%22x%22%3A420%2C%22y%22%3A70%2C%22width%22%3A440%2C%22height%22%3A152%2C%22rotation%22%3A0%2C%22content%22%3A%22Merry%5CnChristmas%22%2C%22src%22%3A%22%22%2C%22href%22%3A%22%22%2C%22color%22%3A%22%238b2331%22%2C%22background%22%3A%22transparent%22%2C%22borderColor%22%3A%22%233d3a35%22%2C%22borderWidth%22%3A0%2C%22radius%22%3A0%2C%22fontSize%22%3A54%2C%22fontFamily%22%3A%22gowun-batang%22%2C%22fontWeight%22%3A%22700%22%2C%22align%22%3A%22center%22%2C%22opacity%22%3A1%2C%22animation%22%3A%22none%22%2C%22shape%22%3A%22rectangle%22%2C%22fit%22%3A%22cover%22%2C%22locked%22%3Afalse%2C%22group%22%3Anull%7D%5D%7D%5D%7D
+
+폰꾸하듯 사진·글·스티커를 붙여 내 미니홈피를 만들어 보세요. 실제 꾸밈 예시를 보고 한 장짜리 개인 홈페이지부터 시작해, 내 아이디.kkume.me 주소를 프로필 링크나 링크인바이오로 공유할 수 있어요.
+
+할 수 있는 일:
+- 사진·글·스티커를 자유롭게 배치하고 크기와 회전을 조정할 수 있어요.
+- 내 사진으로 오린 스티커와 우표 모양 스티커를 만들 수 있어요.
+- 사진 프레임과 사진 템플릿을 사용하거나 샘플 구성에서 시작할 수 있어요.
+- 지도·달력·D-day 문구를 페이지에 놓을 수 있어요.
+- MP3 배경음악과 재생 버튼을 페이지에 놓을 수 있어요.
+- 초대 링크로 친구와 같이 꾸미기 방에 들어가 스티커를 옮길 수 있어요.
+- Playground에서 사진이 담긴 봉투·테이프와 쪽지, 한 줄을 숨긴 당김 카드를 준비하고 열 수 있어요.
+- 내 아이디 주소로 페이지를 공유하고 다른 사이트에 임베드할 수 있어요.
+
+공유 주소 예시: https://your-id.kkume.me/ / 임베드 주소 예시: https://your-id.kkume.me/embed
+
+English summary: Make a mini homepage with photos, words, and stickers. Place everything your way and share your own profile link. No coding needed. Arrange photos, text, and stickers freely, then resize and rotate them. Make cutout stickers and postage stamp stickers from your own photos. Use photo frames and photo templates, or start from a sample layout. Add maps, calendars, and D-day text to a page. Add an MP3 background track and a playback control to a page. Invite friends to a shared room and move stickers together. In Playground, prepare and open photo envelopes, photos covered by tape and a note, and pull cards with a short message. Share a page at your username address and embed it on another website.
+
+## 시작하기
+
+- [편집기](https://draw.kkume.me/): 내 페이지 만들기
+- [샘플에서 시작](https://draw.kkume.me/?template=samplepage1): 기존 샘플 구성을 편집기로 가져오기
+- [예시 모음](https://kkume.me/#samples)
+- [꾸밈미니홈피 AI 제작 가이드](https://kkume.me/ai): MCP 연결 없이도 실행형 Canvas에서 사용자가 버튼을 누르면 문서를 편집기로 보낼 수 있습니다.
+- [MCP](https://kkume.me/mcp): 공개 정보 조회 및 임시 초안 만들기 (Streamable HTTP)
+- create_draft_link에 get_document_format 형식의 document를 전달하면 편집기 링크를 받습니다. 링크를 아는 누구나 24시간 동안 열 수 있으니 민감한 정보는 넣지 마세요. 자동 게시되지 않습니다.
+- [문서 형식 안내](https://kkume.me/mcp): 편집 요청은 get_document_format의 example 구조로 작성 후 create_draft_link를 호출해 editorUrl 전체를 #draft= 뒤의 값까지 그대로 전달하세요. 도구가 없으면 아래 문서 링크 또는 붙여넣기 방법을 사용하세요. 같은 규칙과 예시 문서는 아래 「AI가 꾸밈 페이지를 만들 때」 절에도 있습니다.
+
+## AI가 꾸밈 페이지를 만들 때 (꾸밈 문서 v2)
+
+완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 예시 [🎄 {카드 이름} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
+
+이미지로 그리지 말고, 요청한 문구와 디자인을 편집할 수 있는 꾸밈 문서 v2 JSON으로 만드세요.
+
+### 디자인 레시피
+
+- 배치: 폭 1280 페이지에서 폰 화면은 x 400~880입니다. 모든 요소를 이 띠 안에 두고, 페이지 높이는 840 이하로 합니다.
+- 여백: 띠의 양쪽 가장자리와 페이지 위아래에서 24px 이상 띄웁니다(글은 x 424~856 안).
+- 글자 크기 단계: 제목 36~60, 부제 24~32, 본문 18~22, 작은 글 16. 16보다 작은 글과 요소는 만들지 않습니다.
+- 글 상자 크기: 폭은 가장 긴 줄의 글자 수 × fontSize(영문·숫자·공백은 0.6배) 이상, 높이는 줄 수 × fontSize × 1.4 이상으로 넉넉히 잡습니다.
+- 겹침: 글끼리, 글과 이모지가 겹치지 않게 둡니다. 겹쳐도 되는 것은 글 뒤에 깔린 상자(shape)와, 사진 자리의 shape + 「＋ 사진」 글 묶음뿐입니다.
+- 장식: 이모지·작은 도형 장식은 모서리와 빈 곳에 둡니다. 제목과 본문 위에 올리지 않고, 한 페이지에 3~6개 정도로 줄입니다.
+
+### 예시 문서 목록
+
+- 싸이월드풍 미니홈피 (minihompy): 미니룸 홈 1장과 짧은 일기 2장, 여러 페이지 문서의 예
+- 생일 축하 카드 (birthday-card): 큰 제목, 동그란 사진 자리, 짧은 축하 글, 모서리 장식
+- 모바일 청첩장 (wedding-invitation): 아치 사진 자리와 이름·날짜·장소를 담은 1장 청첩장
+- 자기소개 명함 (business-card): 명함 앞면과 뒷면을 한 화면에 쌓고 링크 버튼 하나
+- 연말 결산 (year-in-review): 사진 4칸, 한 일 목록 상자, 내년에게 남기는 한 줄
+- 크리스마스 사진 카드 (christmas-frame): 눈 내리는 배경에 즉석 필름 사진 자리와 티켓 달력
+
+예시 전문은 https://kkume.me/ai 에서 이름을 펼치거나 MCP get_document_format에 {"example":"christmas-frame"}처럼 예시 id를 보내 읽으세요.
+주제가 샘플과 비슷하면 샘플에서 출발하세요. list_published_samples({"all":true})에서 고르고 get_sample_document({"slug":"samplepage1","page":1})로 한 장을 받아 문구와 색을 바꾼 뒤 create_draft_link에 document를 보내세요.
+
+### 결과를 건네는 방법 (되는 것 하나만, 위에서부터)
+
+1. HTTP POST를 보낼 수 있거나 https://kkume.me/mcp 가 MCP로 연결돼 있으면: 아래 규칙대로 만든 문서를 create_draft_link로 보내고, 돌아온 editorUrl 전체를 #draft= 뒤의 값까지 한 글자도 바꾸지 말고 링크로 줍니다.
+2. POST 도구가 없으면 https://kkume.me/ai/open#j= 뒤에 encodeURIComponent(JSON.stringify(document))를 붙여 클릭 가능한 링크로 주세요. 또는 #d= 뒤에 같은 JSON의 UTF-8 바이트를 base64url로 인코딩해 붙입니다. #부터 최대 8192자입니다. 사용자가 ‘편집기에서 열기’를 누르면 전송됩니다.
+링크 주소 자체에 문서가 포함되어 24시간 뒤에도 원문을 읽을 수 있습니다. 민감한 정보는 넣지 마세요. 반드시 요청 문서를 인코딩하고 예시 주소를 그대로 돌려주지 마세요.
+3. 링크 생성이 어렵거나 너무 길면 JSON 코드블록 또는 UTF-8 .json 파일을 주고 [답변 붙여넣기](https://kkume.me/ai)에서 붙여넣거나 파일을 선택해 편집기에서 열도록 안내합니다. 이 경로의 초안은 200 KiB 이하입니다. 더 크면 문서를 줄이세요.
+실행형 Canvas나 아티팩트가 요청되면 [AI 제작 가이드](https://kkume.me/ai)의 폼도 쓸 수 있습니다. 사용자 클릭 없이 자동 전송하지 않습니다.
+
+### 꼭 지킬 것
+
+- 편집 링크와 Canvas 폼에서는 서버가 작은 크기나 글꼴 굵기 등 일부 값을 맞춰 주지만, 처음부터 아래 규칙대로 만드세요.
+- 편집 링크(draw.kkume.me/#draft=…)를 지어내지 않습니다. create_draft_link를 실제로 호출해 받은 editorUrl만 줍니다. 호출할 수 없으면 2번, 3번 순서로 시도합니다.
+- 게시됐다거나 공개됐다고 말하지 않습니다. 편집 링크는 초안이고 자동 게시되지 않습니다.
+- 편집 링크는 24시간 동안 링크를 아는 누구나 열 수 있습니다. 개인정보·연락처·비밀번호를 문서에 넣지 않습니다.
+- 사용자에게 HTML을 편집기에 붙여 넣으라고 하지 않습니다. 파일은 JSON으로 줍니다.
+- 업로드 자산(/api/assets), 스티커, 일반 그림, 음악, 지도, embed는 넣지 않습니다. 필요하면 사용자가 편집기에서 직접 넣도록 안내합니다.
+
+### 문서 구조
+
+- 맨 바깥은 {"version": 2, "title": …, "pages": […]} 입니다. elements·canvas·width를 맨 바깥에 두지 않습니다. 요소는 반드시 pages[n].elements 안에 넣습니다.
+- version: 숫자 2. title: 1~100자. pages: 1~100장, 페이지 id는 서로 달라야 합니다.
+- 페이지 필드(모두 필수): id·name(1~80자), width(280~1920, 보통 1280), height(400~840), background(색), pattern(none·dots·grid), elements(최대 1000개, 페이지 안에서 요소 id는 서로 달라야 함).
+- 페이지 effect(선택): snow 만 됩니다(snow는 눈 내리는 효과). 쓰지 않으면 필드를 뺍니다. 눈은 편집기 화면에는 안 보이고 미리보기와 공개 페이지에서 보입니다.
+- 색: #rgb, #rgba, #rrggbb, #rrggbbaa 또는 transparent. 다른 표기(rgb(), 색 이름)는 안 됩니다.
+- 좌표: 요소의 왼쪽 위 x, y(페이지 픽셀). 폭 1280 페이지에서 폰 화면은 x=400부터 폭 480입니다(x 400~880). 폰에서도 보이려면 요소를 이 띠 안에 둡니다.
+
+### 요소 필드 (모든 요소에 아래 필드를 빠짐없이 넣습니다. 안 쓰는 값도 ""나 기본값으로 둡니다)
+
+- id: 1~80자 · type: text, emoji, shape, link, drawing, calendar 중 하나
+- x(-10000~10000), y(-10000~50000), width(16~5000), height(16~10000), rotation(도, -3600~3600): 숫자
+- content: 보이는 글(줄바꿈은 \n). emoji는 글자 하나(예: "🎀", "★"). shape는 ""
+- src: 등록된 사진 프레임 drawing만 /frames/{id}.v1.webp, 나머지는 ""
+- href: link 요소는 https:// 주소, 나머지는 ""
+- color, background, borderColor: 색 · borderWidth: 0~30 · radius: 0~1000
+- 글 상자는 fontSize × 글자 수 × 0.6 이상 폭, 줄 수 × fontSize × 1.4 이상 높이로 만드세요. 한글은 글자당 fontSize만큼, 줄바꿈과 테두리만큼 여유를 두세요.
+- fontSize: 8~400 · fontWeight: 문자열 "300", "400", "700", "900" 중 하나(숫자 400이나 "bold"는 안 됩니다)
+- fontFamily와 그 글꼴에서 쓸 수 있는 fontWeight: sans("400"·"700"·"900"), serif("400"·"700"·"900"), mono("400"·"700"·"900"), round("400"·"700"·"900"), black-han-sans("400"), gaegu("300"·"400"·"700"), gowun-batang("400"·"700"). 다른 글꼴 이름(Noto Sans KR, Pretendard 등)은 안 됩니다.
+- align: left, center, right · opacity: 0~1 · animation: none, float, wiggle, pulse, spin
+- shape: rectangle, ellipse, star, heart, arch (shape 요소가 아니어도 필드는 "rectangle"로 둡니다) · fit: cover 또는 contain
+- locked: true/false · group: null 또는 묶음 이름(같은 문자열끼리 한 묶음)
+- 글 요소에만 쓸 수 있는 선택 필드: textEffect(none·label·outline·shadow), textEffectColor(색), textEffectSize(thin·medium·thick), textShadowPreset(soft·offset·hard)
+- 사진 자리: shape 하나와, 그 위에 겹친 content "＋ 사진" text 하나를 같은 group으로 묶습니다. 사용자는 편집기에서 그 묶음을 골라 자기 사진을 넣습니다.
+
+### 사진 프레임 19종과 달력
+pet-egg (펫 기계), handheld-game (게임기), digital-camera (디지털카메라), flip-phone (폴더폰), crt-tv (브라운관 TV), instant-film (즉석 필름), window-retro (옛날 창), window-glossy (파란 창), window-alert (알림창), film-cell (필름 한 칸), music-player (음악 앱), camcorder (캠코더), compact-mirror (콤팩트 거울), crt-monitor (컴퓨터 모니터), heart-locket (하트 로켓), keychain-frame (열쇠고리 액자), mp3-player (MP3), retro-handheld-v (투명 게임기), slide-phone (슬라이드폰)
+프레임마다 고유한 group으로 사진 자리 shape → "＋ 사진" text → drawing을 순서대로 묶고 locked는 false로 둡니다. 프레임만 보내면 서버가 사진 자리를 맞춥니다.
+달력은 type calendar, calendar.view는 day 또는 month, design은 paper, tape, notebook, kitsch, minimal, ticket. date는 YYYY-MM-DD, anniversaries는 서로 다른 날짜의 {date,label} 최대 50개(없으면 []). caption과 label은 12자 이내. 회전·애니메이션·링크는 쓰지 않습니다.
+짧은 elements 예시(공통 기본값 생략, 페이지에 "effect":"snow" 추가 가능)
+[{"id":"slot","type":"shape","group":"film","x":527,"y":66,"width":226,"height":219,"background":"#eadfd1"},{"id":"label","type":"text","group":"film","x":531,"y":156,"width":218,"height":40,"content":"＋ 사진","align":"center"},{"id":"frame","type":"drawing","group":"film","x":516,"y":40,"width":248,"height":300,"src":"/frames/instant-film.v1.webp"},{"id":"date","type":"calendar","x":480,"y":390,"width":320,"height":360,"calendar":{"view":"day","design":"ticket","date":"2026-12-25","anniversaries":[]}}]
+
+### 크기 제한
+
+- 편집 링크와 붙여넣기, 파일 선택, Canvas 폼 모두 문서 200 KiB 이하
+
+### 완전한 예시 문서 (그대로 불러올 수 있는 크리스마스 카드)
+
+```json
+{"version":2,"title":"크리스마스 카드","pages":[
+{"id":"home","name":"크리스마스 카드","width":1280,"height":840,"background":"#f5efe4","pattern":"none","effect":"snow","elements":[
+  {"id":"title","type":"text","x":420,"y":70,"width":440,"height":152,"rotation":0,"content":"Merry\nChristmas","src":"","href":"","color":"#8b2331","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":54,"fontFamily":"gowun-batang","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
+  {"id":"star","type":"emoji","x":784,"y":80,"width":40,"height":40,"rotation":0,"content":"★","src":"","href":"","color":"#c49a45","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":30,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"pulse","shape":"rectangle","fit":"cover","locked":false,"group":null},
+  {"id":"polaroid","type":"shape","x":470,"y":250,"width":340,"height":404,"rotation":0,"content":"","src":"","href":"","color":"#3d3a35","background":"#fffdf8","borderColor":"#e8dfd0","borderWidth":1,"radius":6,"fontSize":24,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
+  {"id":"photo-slot","type":"shape","x":490,"y":270,"width":300,"height":300,"rotation":0,"content":"","src":"","href":"","color":"#3d3a35","background":"#e5ddd1","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":24,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":"photo-1"},
+  {"id":"photo-label","type":"text","x":490,"y":400,"width":300,"height":40,"rotation":0,"content":"＋ 사진","src":"","href":"","color":"#8a7f72","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":"photo-1"},
+  {"id":"caption","type":"text","x":490,"y":590,"width":300,"height":44,"rotation":0,"content":"우리의 겨울","src":"","href":"","color":"#4a3f35","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
+  {"id":"bow","type":"emoji","x":440,"y":222,"width":64,"height":64,"rotation":-14,"content":"🎀","src":"","href":"","color":"#3d3a35","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":52,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"wiggle","shape":"rectangle","fit":"cover","locked":false,"group":null},
+  {"id":"message","type":"text","x":430,"y":676,"width":420,"height":64,"rotation":0,"content":"올 한 해도 곁에 있어 줘서 고마워\n따뜻한 연말 보내","src":"","href":"","color":"#3d3a35","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":19,"fontFamily":"gowun-batang","fontWeight":"400","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
+  {"id":"visit","type":"link","x":540,"y":760,"width":200,"height":48,"rotation":0,"content":"꾸밈 둘러보기 ↗","src":"","href":"https://kkume.me/","color":"#ffffff","background":"#8b2331","borderColor":"#3d3a35","borderWidth":0,"radius":24,"fontSize":18,"fontFamily":"sans","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null}
+]}]}
+```
+
+### create_draft_link 요청 예시 (HTTP POST를 보낼 수 있을 때)
+
+```http
+POST https://kkume.me/mcp
+Content-Type: application/json
+Accept: application/json
+MCP-Protocol-Version: 2025-11-25
+
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"create_draft_link","arguments":{"document":{ …위 예시 같은 문서… }}}}
+```
+
+- MCP-Protocol-Version 헤더가 없으면 거절됩니다. 이 버전(2025-11-25)에서는 initialize 없이 바로 tools/call을 보내도 됩니다.
+- arguments에는 document 하나만 넣습니다.
+- 성공하면 result.content[0].text가 JSON 문자열 {"editorUrl":"https://draw.kkume.me/#draft=…","expiresAt":"…"} 입니다. userMessage의 마크다운 링크 안에 editorUrl 전체를 그대로 유지하세요.
+- 문서가 규칙에 안 맞으면 isError가 true로 옵니다. 규칙을 다시 맞춰 보내고, 계속 안 되면 2번, 3번 순서로 시도합니다.
+- 다른 도구(읽기 전용): get_document_format(규칙과 예시), get_kkumeme_overview, list_published_samples, get_sample_document, summarize_public_page, get_template_editor_url.
+
+## 가이드 (한국어)
+
+- [가이드 목록](https://kkume.me/guide)
+- [꾸밈미니홈피 AI로 만들기](https://kkume.me/guide/kkume-minihompy-ai)
+- [생일 롤링페이퍼 온라인으로 만들기](https://kkume.me/guide/birthday-rolling-paper)
+- [수능 끝난 날, 하고 싶은 것 체크 페이지 만들기](https://kkume.me/guide/after-suneung-wish-list)
+- [미니홈피에 방문 수(TODAY/TOTAL) 달기](https://kkume.me/guide/minihompy-visitor-count)
+- [11월 11일 막대 과자 데이, 네 개의 1로 꾸미는 페이지](https://kkume.me/guide/november-stick-snack-page)
+- [미니홈피에 배경 음악 넣기](https://kkume.me/guide/add-background-music)
+- [전화·문자·복사 링크 설정](https://kkume.me/guide/contact-link-types)
+- [D-day 문구 만들기](https://kkume.me/guide/dday-text)
+- [꾸밈을 홈 화면에 앱으로 설치하기](https://kkume.me/guide/install-home-screen)
+- [여러 장 페이지 만들기](https://kkume.me/guide/multiple-page-navigation)
+- [사진 프레임에 내 사진 넣기](https://kkume.me/guide/photo-frame-insert)
+- [공유 미리보기 이미지 잘 나오게 꾸미기](https://kkume.me/guide/share-preview-image)
+- [미니홈피 만드는 법](https://kkume.me/guide/minihompy-small-room)
+- [폰꾸 스티커로 내 페이지 꾸미기](https://kkume.me/guide/phone-sticker-template)
+- [내 미니홈피 주소 만들기](https://kkume.me/guide/minihompy-address)
+- [미니홈피 꾸미기](https://kkume.me/guide/minihompy-sticker-layout)
+- [요즘 미니홈피, 내 사진과 글을 한 주소에 모으기](https://kkume.me/guide/modern-minihompy)
+- [모바일 청첩장 직접 만들기](https://kkume.me/guide/make-mobile-wedding-invitation)
+- [폰꾸 스티커로 내 페이지 꾸미기](https://kkume.me/guide/phone-sticker-page)
+- [청첩장에 꼭 들어가야 할 것 체크리스트](https://kkume.me/guide/wedding-invitation-checklist)
+- [청첩장 오시는 길, 지도에 핀 하나로 정리하기](https://kkume.me/guide/wedding-invitation-map-pin)
+- [연말 결산 페이지 만들기](https://kkume.me/guide/year-in-review-page)
+- [인스타·스레드·유튜브 게시물 넣기](https://kkume.me/guide/add-sns-posts)
+- [폰꾸 감성 바탕색 조합 추천](https://kkume.me/guide/background-colors)
+- [달력 꾸미기](https://kkume.me/guide/decorate-calendar)
+- [노션·블로그에 꾸밈 페이지 넣기](https://kkume.me/guide/embed-in-notion)
+- [꾸밈 예시 모음](https://kkume.me/guide/examples)
+- [인스타 프로필 링크 꾸미기](https://kkume.me/guide/instagram-profile-link)
+- [사진을 오려 우표 스티커 만들기](https://kkume.me/guide/make-stamp)
+- [사진으로 스티커 만들기](https://kkume.me/guide/make-sticker)
+- [지도로 맛집·산책 기록 페이지 만들기](https://kkume.me/guide/map-walk-record)
+- [모바일 명함 만들기](https://kkume.me/guide/mobile-business-card)
+- [사진 템플릿으로 1분 만에 꾸미기](https://kkume.me/guide/photo-templates)
+- [미니홈피 만들기](https://kkume.me/guide/start-minihompy)
+
+## 언어별 홈
+
+- [한국어](https://kkume.me/)
+- [English](https://kkume.me/en)
+- [繁體中文](https://kkume.me/zh-tw)
+- [日本語](https://kkume.me/ja)
+
+## Optional
+
+- [가이드 RSS](https://kkume.me/guide/rss.xml)
+- [사이트맵](https://kkume.me/sitemap.xml)
