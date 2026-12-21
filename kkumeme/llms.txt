@@ -1,6 +1,8 @@
-# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-21 11:40 KST)
+# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-21 12:40 KST)
 # 원본이 열리면 원본을 우선 사용하세요. 이 사본은 원본을 못 여는 AI를 위한 것이에요.
 # 꾸밈 · kkumeme
+
+이 페이지가 열리지 않으면 [GitHub 미러](https://raw.githubusercontent.com/kalwlstjd3/devrocket-media/main/kkumeme/llms.txt)를 확인하세요.
 
 > 내 마음대로 꾸미고 공유하기
 
@@ -9,12 +11,12 @@
 트리와 눈발을 넣었어요. 꾸밈에서 문구와 장식을 직접 바꿀 수 있어요. 이 편집 링크는 24시간 동안 열려요.
 [🎄 Open your snowy Christmas card](link)
 I added a tree and falling snow. You can edit the text and decorations in kkumeme. This editor link works for 24 hours.
-꾸밈 문서 v2를 만들고 먼저 편집 링크를 주세요. MCP를 쓸 수 있으면 create_draft_link의 editorUrl을 그대로 줍니다.
+꾸밈 문서 v2를 만들고 먼저 편집 링크를 주세요. MCP를 쓸 수 있으면 create_draft_link의 editorUrl을 그대로 줍니다. 응답이 끊기면 10분 안에 같은 요청을 다시 보내도 됩니다.
 POST 도구가 없으면 https://kkume.me/ai/open#z= + base64url(deflate-raw(UTF-8(JSON.stringify(document))))로 주세요. #부터 최대 16384자입니다.
 압축할 수 없으면 JSON을 encodeURIComponent로 인코딩해서 https://kkume.me/ai/open#j= 뒤에 붙이세요. 공식: https://kkume.me/ai/open#j= + encodeURIComponent(JSON.stringify(document))
 편집기에 ‘파일 불러오기’라는 메뉴는 없습니다. 편집기 메뉴를 안내하지 마세요. 링크 생성이 어렵거나 길이 제한(#j=는 #부터 8192자)을 넘으면 JSON을 주고 https://kkume.me/ai 의 ‘AI가 준 내용 붙여넣기’ 칸에 붙여넣거나 .json 파일을 선택한 뒤 ‘편집기에서 열기’를 누르도록 안내하세요.
 주소에 문서 전체가 남으니 개인정보를 넣지 마세요. 아래 예시 대신 요청받은 문서를 인코딩하세요.
-짧은 문서 링크 예시: https://kkume.me/ai/open#j=%7B%22version%22%3A2%2C%22title%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22pages%22%3A%5B%7B%22id%22%3A%22home%22%2C%22name%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22width%22%3A1280%2C%22height%22%3A840%2C%22background%22%3A%22%23f5efe4%22%2C%22pattern%22%3A%22none%22%2C%22effect%22%3A%22snow%22%2C%22elements%22%3A%5B%7B%22id%22%3A%22title%22%2C%22type%22%3A%22text%22%2C%22x%22%3A420%2C%22y%22%3A70%2C%22width%22%3A440%2C%22height%22%3A152%2C%22rotation%22%3A0%2C%22content%22%3A%22Merry%5CnChristmas%22%2C%22src%22%3A%22%22%2C%22href%22%3A%22%22%2C%22color%22%3A%22%238b2331%22%2C%22background%22%3A%22transparent%22%2C%22borderColor%22%3A%22%233d3a35%22%2C%22borderWidth%22%3A0%2C%22radius%22%3A0%2C%22fontSize%22%3A54%2C%22fontFamily%22%3A%22gowun-batang%22%2C%22fontWeight%22%3A%22700%22%2C%22align%22%3A%22center%22%2C%22opacity%22%3A1%2C%22animation%22%3A%22none%22%2C%22shape%22%3A%22rectangle%22%2C%22fit%22%3A%22cover%22%2C%22locked%22%3Afalse%2C%22group%22%3Anull%7D%5D%7D%5D%7D
+짧은 문서 링크 예시: https://kkume.me/ai/open#j=%7B%22version%22%3A2%2C%22title%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22pages%22%3A%5B%7B%22id%22%3A%22home%22%2C%22name%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22width%22%3A1280%2C%22height%22%3A840%2C%22background%22%3A%22%23f5efe4%22%2C%22pattern%22%3A%22none%22%2C%22effect%22%3A%22snow%22%2C%22elements%22%3A%5B%7B%22id%22%3A%22title%22%2C%22type%22%3A%22text%22%2C%22x%22%3A420%2C%22y%22%3A70%2C%22width%22%3A440%2C%22height%22%3A152%2C%22content%22%3A%22Merry%5CnChristmas%22%2C%22color%22%3A%22%238b2331%22%2C%22borderColor%22%3A%22%233d3a35%22%2C%22fontSize%22%3A54%2C%22fontFamily%22%3A%22gowun-batang%22%2C%22fontWeight%22%3A%22700%22%2C%22align%22%3A%22center%22%7D%5D%7D%5D%7D
 
 폰꾸하듯 사진·글·스티커를 붙여 내 미니홈피를 만들어 보세요. 실제 꾸밈 예시를 보고 한 장짜리 개인 홈페이지부터 시작해, 내 아이디.kkume.me 주소를 프로필 링크나 링크인바이오로 공유할 수 있어요.
 
@@ -96,7 +98,17 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - 색: #rgb, #rgba, #rrggbb, #rrggbbaa 또는 transparent. 다른 표기(rgb(), 색 이름)는 안 됩니다.
 - 좌표: 요소의 왼쪽 위 x, y(페이지 픽셀). 폭 1280 페이지에서 폰 화면은 x=400부터 폭 480입니다(x 400~880). 폰에서도 보이려면 요소를 이 띠 안에 둡니다.
 
-### 요소 필드 (모든 요소에 아래 필드를 빠짐없이 넣습니다. 안 쓰는 값도 ""나 기본값으로 둡니다)
+### 요소 필드 · 짧은 형식
+
+id·type·x·y와 종류별 내용만 적으세요. text·emoji는 content, link는 content와 href, drawing은 src, calendar는 calendar가 필요합니다. 반복 장식은 각 장에 짧게 다시 넣으세요.
+안 적으면 기본값 · 종류 | width × height | fontSize | fontWeight | align | background
+text | 320 × 72 | 24 | 400 | left | transparent
+emoji | 112 × 112 | 96 | 400 | center | transparent
+shape | 160 × 120 | 24 | 400 | center | #c3f653
+link | 240 × 56 | 24 | 700 | center | transparent
+drawing | 300 × 300 | 24 | 400 | center | transparent
+calendar | 360 × 360 | 24 | 400 | center | transparent
+rotation·borderWidth·radius 0, content·src·href "", color·borderColor #20231e, fontFamily sans, opacity 1, animation none, shape rectangle, fit cover, locked false, group null
 
 - id: 1~80자 · type: text, emoji, shape, link, drawing, calendar 중 하나
 - x(-10000~10000), y(-10000~50000), width(16~5000), height(16~10000), rotation(도, -3600~3600): 숫자
@@ -108,7 +120,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - fontSize: 8~400 · fontWeight: 문자열 "300", "400", "700", "900" 중 하나(숫자 400이나 "bold"는 안 됩니다)
 - fontFamily와 그 글꼴에서 쓸 수 있는 fontWeight: sans("400"·"700"·"900"), serif("400"·"700"·"900"), mono("400"·"700"·"900"), round("400"·"700"·"900"), black-han-sans("400"), gaegu("300"·"400"·"700"), gowun-batang("400"·"700"). 다른 글꼴 이름(Noto Sans KR, Pretendard 등)은 안 됩니다.
 - align: left, center, right · opacity: 0~1 · animation: none, float, wiggle, pulse, spin
-- shape: rectangle, ellipse, star, heart, arch (shape 요소가 아니어도 필드는 "rectangle"로 둡니다) · fit: cover 또는 contain
+- shape: rectangle, ellipse, star, heart, arch · fit: cover 또는 contain
 - locked: true/false · group: null 또는 묶음 이름(같은 문자열끼리 한 묶음)
 - 글 요소에만 쓸 수 있는 선택 필드: textEffect(none·label·outline·shadow), textEffectColor(색), textEffectSize(thin·medium·thick), textShadowPreset(soft·offset·hard)
 - 사진 자리: shape 하나와, 그 위에 겹친 content "＋ 사진" text 하나를 같은 group으로 묶습니다. 사용자는 편집기에서 그 묶음을 골라 자기 사진을 넣습니다.
@@ -124,21 +136,10 @@ pet-egg (펫 기계), handheld-game (게임기), digital-camera (디지털카메
 
 - 편집 링크와 붙여넣기, 파일 선택, Canvas 폼 모두 문서 200 KiB 이하
 
-### 완전한 예시 문서 (그대로 불러올 수 있는 크리스마스 카드)
+### 짧은 예시 문서 (그대로 불러올 수 있는 크리스마스 카드)
 
 ```json
-{"version":2,"title":"크리스마스 카드","pages":[
-{"id":"home","name":"크리스마스 카드","width":1280,"height":840,"background":"#f5efe4","pattern":"none","effect":"snow","elements":[
-  {"id":"title","type":"text","x":420,"y":70,"width":440,"height":152,"rotation":0,"content":"Merry\nChristmas","src":"","href":"","color":"#8b2331","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":54,"fontFamily":"gowun-batang","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
-  {"id":"star","type":"emoji","x":784,"y":80,"width":40,"height":40,"rotation":0,"content":"★","src":"","href":"","color":"#c49a45","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":30,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"pulse","shape":"rectangle","fit":"cover","locked":false,"group":null},
-  {"id":"polaroid","type":"shape","x":470,"y":250,"width":340,"height":404,"rotation":0,"content":"","src":"","href":"","color":"#3d3a35","background":"#fffdf8","borderColor":"#e8dfd0","borderWidth":1,"radius":6,"fontSize":24,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
-  {"id":"photo-slot","type":"shape","x":490,"y":270,"width":300,"height":300,"rotation":0,"content":"","src":"","href":"","color":"#3d3a35","background":"#e5ddd1","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":24,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":"photo-1"},
-  {"id":"photo-label","type":"text","x":490,"y":400,"width":300,"height":40,"rotation":0,"content":"＋ 사진","src":"","href":"","color":"#8a7f72","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":"photo-1"},
-  {"id":"caption","type":"text","x":490,"y":590,"width":300,"height":44,"rotation":0,"content":"우리의 겨울","src":"","href":"","color":"#4a3f35","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
-  {"id":"bow","type":"emoji","x":440,"y":222,"width":64,"height":64,"rotation":-14,"content":"🎀","src":"","href":"","color":"#3d3a35","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":52,"fontFamily":"sans","fontWeight":"400","align":"center","opacity":1,"animation":"wiggle","shape":"rectangle","fit":"cover","locked":false,"group":null},
-  {"id":"message","type":"text","x":430,"y":676,"width":420,"height":64,"rotation":0,"content":"올 한 해도 곁에 있어 줘서 고마워\n따뜻한 연말 보내","src":"","href":"","color":"#3d3a35","background":"transparent","borderColor":"#3d3a35","borderWidth":0,"radius":0,"fontSize":19,"fontFamily":"gowun-batang","fontWeight":"400","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null},
-  {"id":"visit","type":"link","x":540,"y":760,"width":200,"height":48,"rotation":0,"content":"꾸밈 둘러보기 ↗","src":"","href":"https://kkume.me/","color":"#ffffff","background":"#8b2331","borderColor":"#3d3a35","borderWidth":0,"radius":24,"fontSize":18,"fontFamily":"sans","fontWeight":"700","align":"center","opacity":1,"animation":"none","shape":"rectangle","fit":"cover","locked":false,"group":null}
-]}]}
+{"version":2,"title":"크리스마스 카드","pages":[{"id":"home","name":"크리스마스 카드","width":1280,"height":840,"background":"#f5efe4","pattern":"none","effect":"snow","elements":[{"id":"title","type":"text","x":420,"y":70,"width":440,"height":152,"content":"Merry\nChristmas","color":"#8b2331","borderColor":"#3d3a35","fontSize":54,"fontFamily":"gowun-batang","fontWeight":"700","align":"center"},{"id":"star","type":"emoji","x":784,"y":80,"width":40,"height":40,"content":"★","color":"#c49a45","borderColor":"#3d3a35","fontSize":30,"animation":"pulse"},{"id":"polaroid","type":"shape","x":470,"y":250,"width":340,"height":404,"color":"#3d3a35","background":"#fffdf8","borderColor":"#e8dfd0","borderWidth":1,"radius":6},{"id":"photo-slot","type":"shape","x":490,"y":270,"width":300,"height":300,"color":"#3d3a35","background":"#e5ddd1","borderColor":"#3d3a35","group":"photo-1"},{"id":"photo-label","type":"text","x":490,"y":400,"width":300,"height":40,"content":"＋ 사진","color":"#8a7f72","borderColor":"#3d3a35","fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center","group":"photo-1"},{"id":"caption","type":"text","x":490,"y":590,"width":300,"height":44,"content":"우리의 겨울","color":"#4a3f35","borderColor":"#3d3a35","fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center"},{"id":"bow","type":"emoji","x":440,"y":222,"width":64,"height":64,"rotation":-14,"content":"🎀","color":"#3d3a35","borderColor":"#3d3a35","fontSize":52,"animation":"wiggle"},{"id":"message","type":"text","x":430,"y":676,"width":420,"height":64,"content":"올 한 해도 곁에 있어 줘서 고마워\n따뜻한 연말 보내","color":"#3d3a35","borderColor":"#3d3a35","fontSize":19,"fontFamily":"gowun-batang","align":"center"},{"id":"visit","type":"link","x":540,"y":760,"width":200,"height":48,"content":"꾸밈 둘러보기 ↗","href":"https://kkume.me/","color":"#ffffff","background":"#8b2331","borderColor":"#3d3a35","radius":24,"fontSize":18}]}]}
 ```
 
 ### create_draft_link 요청 예시 (HTTP POST를 보낼 수 있을 때)
