@@ -1,4 +1,4 @@
-# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-21 18:15 KST)
+# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-22 09:45 KST)
 # 원본이 열리면 원본을 우선 사용하세요. 이 사본은 원본을 못 여는 AI를 위한 것이에요.
 # 꾸밈 · kkumeme
 
@@ -49,6 +49,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 예시 [🎄 {카드 이름} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
 
 이미지로 그리지 말고, 요청한 문구와 디자인을 편집할 수 있는 꾸밈 문서 v2 JSON으로 만드세요.
+캐릭터는 사각형을 쌓지 말고 path로 그리고, 같은 캐릭터의 조각(얼굴·귀·몸통·옷)은 group으로 묶으세요. 사람 캐릭터는 아래 「펜 경로」의 미니미 예시처럼 조각마다 shape + path로 나눕니다.
 
 ### 디자인 레시피
 
@@ -58,11 +59,13 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - 글 상자 크기: 폭은 가장 긴 줄의 글자 수 × fontSize(영문·숫자·공백은 0.6배) 이상, 높이는 줄 수 × fontSize × 1.4 이상으로 넉넉히 잡습니다.
 - 겹침: 글끼리, 글과 이모지가 겹치지 않게 둡니다. 겹쳐도 되는 것은 글 뒤에 깔린 상자(shape)와, 사진 자리의 shape + 「＋ 사진」 글 묶음뿐입니다.
 - 장식: 이모지·작은 도형 장식은 모서리와 빈 곳에 둡니다. 제목과 본문 위에 올리지 않고, 한 페이지에 3~6개 정도로 줄입니다.
+- 캐릭터 그리기: 사람·동물 캐릭터는 사각형을 쌓지 말고 조각(머리카락·얼굴·눈·볼·몸통·팔·다리·신발)마다 shape 요소 하나에 path를 넣습니다. 곡선 Q·C 위주로 그리고 fill과 윤곽선 color를 함께 줍니다. 순서는 큰 면(얼굴·몸통) → 머리카락·옷 → 눈·볼 같은 작은 점 → 입 같은 윤곽선이고, 마지막에 조각 모두를 같은 group 이름으로 묶습니다. 요소는 뒤에 적을수록 위에 보이니 뒷머리·다리처럼 가려질 조각은 앞에 적습니다. 예: 미니홈피(minihompy) 미니룸의 미니미.
+- 픽셀 느낌: 픽셀 그림 느낌을 낼 때도 작은 사각형을 늘어놓지 말고, 계단처럼 꺾이는 L 명령 path로 그립니다.
 - 탭: 여러 장일 때 탭·메뉴는 type link + href page:<id>로 만드세요. id는 이동할 장의 실제 id입니다.
 
 ### 예시 문서 목록
 
-- 싸이월드풍 미니홈피 (minihompy): 미니룸 홈 1장과 짧은 일기 2장, 여러 페이지 문서의 예
+- 싸이월드풍 미니홈피 (minihompy): 펜(path)으로 그린 미니미가 있는 미니룸 홈 1장과 짧은 일기 2장, 여러 페이지 문서의 예
 - 생일 축하 카드 (birthday-card): 큰 제목, 동그란 사진 자리, 짧은 축하 글, 모서리 장식
 - 모바일 청첩장 (wedding-invitation): 아치 사진 자리와 이름·날짜·장소를 담은 1장 청첩장
 - 자기소개 명함 (business-card): 명함 앞면과 뒷면을 한 화면에 쌓고 링크 버튼 하나
@@ -135,6 +138,13 @@ rotation·borderWidth·radius 0, content·src·href "", color·borderColor #2023
 - path 요소의 content·src·href는 비워 둡니다. background·borderWidth·shape는 쓰이지 않습니다.
 path 예시(고양이 얼굴 윤곽, 곡선 + 채우기)
 {"id":"cat-face","type":"shape","x":480,"y":160,"width":240,"height":190,"group":"cat","path":{"commands":[["M",0.1,0.45],["L",0.12,0.08],["L",0.34,0.24],["Q",0.5,0.18,0.66,0.24],["L",0.88,0.08],["L",0.9,0.45],["C",1,1,0,1,0.1,0.45],["Z"]],"color":"#473026","width":4,"cap":"round","fill":"#ffdfb7"}}
+사람 캐릭터 path 예시(미니미, group "minimi"). 전체 16조각 중 6조각만 옮겼습니다. 전체는 minihompy 예시 1장 미니룸(https://kkume.me/ai 의 예시 펼치기 또는 get_document_format {"example":"minihompy"})에 있습니다. 뒷머리·다리·신발 → 몸통·팔 → 얼굴 → 앞머리·리본 → 눈·볼 → 입 순서로 적습니다(뒤에 적을수록 위에 보임).
+{"id":"minimi-hair-back","type":"shape","x":596,"y":198,"width":88,"height":96,"group":"minimi","path":{"commands":[["M",0.5,0.03],["C",0.82,0.03,0.98,0.22,0.98,0.5],["L",0.98,0.84],["Q",0.98,0.97,0.86,0.97],["L",0.14,0.97],["Q",0.02,0.97,0.02,0.84],["L",0.02,0.5],["C",0.02,0.22,0.18,0.03,0.5,0.03],["Z"]],"color":"#2f3e4a","width":2,"fill":"#2f3e4a"}}
+{"id":"minimi-body","type":"shape","x":604,"y":278,"width":72,"height":68,"group":"minimi","path":{"commands":[["M",0.3,0.04],["Q",0.5,0.12,0.7,0.04],["L",0.82,0.1],["Q",0.9,0.5,0.98,0.88],["Q",0.5,1,0.02,0.88],["Q",0.1,0.5,0.18,0.1],["Z"]],"color":"#2f3e4a","width":2,"fill":"#2f6f96"}}
+{"id":"minimi-face","type":"shape","x":600,"y":208,"width":80,"height":72,"group":"minimi","path":{"commands":[["M",0.5,0.03],["C",0.76,0.03,0.97,0.24,0.97,0.5],["C",0.97,0.76,0.76,0.97,0.5,0.97],["C",0.24,0.97,0.03,0.76,0.03,0.5],["C",0.03,0.24,0.24,0.03,0.5,0.03],["Z"]],"color":"#2f3e4a","width":2.5,"fill":"#ffffff"}}
+{"id":"minimi-eye-left","type":"shape","x":620,"y":238,"width":16,"height":18,"group":"minimi","path":{"commands":[["M",0.5,0.15],["C",0.693,0.15,0.85,0.307,0.85,0.5],["C",0.85,0.693,0.693,0.85,0.5,0.85],["C",0.307,0.85,0.15,0.693,0.15,0.5],["C",0.15,0.307,0.307,0.15,0.5,0.15],["Z"]],"color":"#2f3e4a","width":1,"fill":"#2f3e4a"}}
+{"id":"minimi-cheek-left","type":"shape","x":610,"y":254,"width":20,"height":16,"group":"minimi","opacity":0.6,"path":{"commands":[["M",0.5,0.1],["C",0.721,0.1,0.9,0.279,0.9,0.5],["C",0.9,0.721,0.721,0.9,0.5,0.9],["C",0.279,0.9,0.1,0.721,0.1,0.5],["C",0.1,0.279,0.279,0.1,0.5,0.1],["Z"]],"color":"#f29b38","width":1,"fill":"#f29b38"}}
+{"id":"minimi-mouth","type":"shape","x":632,"y":258,"width":16,"height":16,"group":"minimi","path":{"commands":[["M",0.15,0.3],["Q",0.5,0.85,0.85,0.3]],"color":"#2f3e4a","width":2.5}}
 
 ### 사진 프레임 19종과 달력
 pet-egg (펫 기계), handheld-game (게임기), digital-camera (디지털카메라), flip-phone (폴더폰), crt-tv (브라운관 TV), instant-film (즉석 필름), window-retro (옛날 창), window-glossy (파란 창), window-alert (알림창), film-cell (필름 한 칸), music-player (음악 앱), camcorder (캠코더), compact-mirror (콤팩트 거울), crt-monitor (컴퓨터 모니터), heart-locket (하트 로켓), keychain-frame (열쇠고리 액자), mp3-player (MP3), retro-handheld-v (투명 게임기), slide-phone (슬라이드폰)
