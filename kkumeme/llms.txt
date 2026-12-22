@@ -6,17 +6,12 @@
 
 > 내 마음대로 꾸미고 공유하기
 
-완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 예시 [🎄 {카드 이름} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
-[🎄 눈이 내리는 크리스마스 카드 열기](링크)
-트리와 눈발을 넣었어요. 꾸밈에서 문구와 장식을 직접 바꿀 수 있어요. 이 편집 링크는 24시간 동안 열려요.
-[🎄 Open your snowy Christmas card](link)
-I added a tree and falling snow. You can edit the text and decorations in kkumeme. This editor link works for 24 hours.
+완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 형식 [{제목} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
 꾸밈 문서 v2를 만들고 먼저 편집 링크를 주세요. MCP를 쓸 수 있으면 create_draft_link의 editorUrl을 그대로 줍니다. 응답이 끊기면 10분 안에 같은 요청을 다시 보내도 됩니다.
 POST 도구가 없으면 https://kkume.me/ai/open#z= + base64url(deflate-raw(UTF-8(JSON.stringify(document))))로 주세요. #부터 최대 16384자입니다.
 압축할 수 없으면 JSON을 encodeURIComponent로 인코딩해서 https://kkume.me/ai/open#j= 뒤에 붙이세요. 공식: https://kkume.me/ai/open#j= + encodeURIComponent(JSON.stringify(document))
 편집기에 ‘파일 불러오기’라는 메뉴는 없습니다. 편집기 메뉴를 안내하지 마세요. 링크 생성이 어렵거나 길이 제한(#j=는 #부터 8192자)을 넘으면 JSON을 주고 https://kkume.me/ai 의 ‘AI가 준 내용 붙여넣기’ 칸에 붙여넣거나 .json 파일을 선택한 뒤 ‘편집기에서 열기’를 누르도록 안내하세요.
-주소에 문서 전체가 남으니 개인정보를 넣지 마세요. 아래 예시 대신 요청받은 문서를 인코딩하세요.
-짧은 문서 링크 예시: https://kkume.me/ai/open#j=%7B%22version%22%3A2%2C%22title%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22pages%22%3A%5B%7B%22id%22%3A%22home%22%2C%22name%22%3A%22%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B9%B4%EB%93%9C%22%2C%22width%22%3A1280%2C%22height%22%3A840%2C%22background%22%3A%22%23f5efe4%22%2C%22pattern%22%3A%22none%22%2C%22effect%22%3A%22snow%22%2C%22elements%22%3A%5B%7B%22id%22%3A%22title%22%2C%22type%22%3A%22text%22%2C%22x%22%3A420%2C%22y%22%3A70%2C%22width%22%3A440%2C%22height%22%3A152%2C%22content%22%3A%22Merry%5CnChristmas%22%2C%22color%22%3A%22%238b2331%22%2C%22borderColor%22%3A%22%233d3a35%22%2C%22fontSize%22%3A54%2C%22fontFamily%22%3A%22gowun-batang%22%2C%22fontWeight%22%3A%22700%22%2C%22align%22%3A%22center%22%7D%5D%7D%5D%7D
+주소에 문서 전체가 남으니 개인정보를 넣지 마세요.
 
 폰꾸하듯 사진·글·스티커를 붙여 내 미니홈피를 만들어 보세요. 실제 꾸밈 예시를 보고 한 장짜리 개인 홈페이지부터 시작해, 내 아이디.kkume.me 주소를 프로필 링크나 링크인바이오로 공유할 수 있어요.
 
@@ -42,47 +37,19 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - [꾸밈미니홈피 AI 제작 가이드](https://kkume.me/ai): MCP 연결 없이도 실행형 Canvas에서 사용자가 버튼을 누르면 문서를 편집기로 보낼 수 있습니다.
 - [MCP](https://kkume.me/mcp): 공개 정보 조회 및 임시 초안 만들기 (Streamable HTTP)
 - create_draft_link에 get_document_format 형식의 document를 전달하면 편집기 링크를 받습니다. 링크를 아는 누구나 24시간 동안 열 수 있으니 민감한 정보는 넣지 마세요. 자동 게시되지 않습니다.
-- [문서 형식 안내](https://kkume.me/mcp): 편집 요청은 get_document_format의 example 구조로 작성 후 create_draft_link를 호출해 editorUrl 전체를 #draft= 뒤의 값까지 그대로 전달하세요. 도구가 없으면 아래 문서 링크 또는 붙여넣기 방법을 사용하세요. 같은 규칙과 예시 문서는 아래 「AI가 꾸밈 페이지를 만들 때」 절에도 있습니다.
+- [문서 형식 안내](https://kkume.me/mcp): 편집 요청은 get_document_format의 설명서대로 작성한 뒤 create_draft_link를 호출해 editorUrl 전체를 #draft= 뒤의 값까지 그대로 전달하세요. 도구가 없으면 아래 문서 링크 또는 붙여넣기 방법을 사용하세요. 같은 설명서는 아래 「AI가 꾸밈 페이지를 만들 때」 절에도 있습니다.
 
 ## AI가 꾸밈 페이지를 만들 때 (꾸밈 문서 v2)
 
-완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 예시 [🎄 {카드 이름} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
+완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 형식 [{제목} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 #draft= 링크에만 해당합니다. 링크를 건네고 멈추세요. 게시 미리보기를 열거나 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
 
-이미지로 그리지 말고, 요청한 문구와 디자인을 편집할 수 있는 꾸밈 문서 v2 JSON으로 만드세요.
-캐릭터는 사각형을 쌓지 말고 path로 그리고, 같은 캐릭터의 조각(얼굴·귀·몸통·옷)은 group으로 묶으세요. 사람 캐릭터는 아래 「그림 예시」처럼 조각마다 shape + path로 나눕니다. 예시 캐릭터를 그대로 옮기지 마세요(레시피 「캐릭터 바꿔 그리기」).
-
-### 디자인 레시피
-
-- 배치: 폭 1280 페이지에서 폰 화면은 x 400~880입니다. 모든 요소를 이 띠 안에 두고, 페이지 높이는 840 이하로 합니다.
-- 여백: 띠의 양쪽 가장자리와 페이지 위아래에서 24px 이상 띄웁니다(글은 x 424~856 안).
-- 글자 크기 단계: 제목 36~60, 부제 24~32, 본문 18~22, 작은 글 16. 16보다 작은 글과 요소는 만들지 않습니다.
-- 글 상자 크기: 폭은 가장 긴 줄의 글자 수 × fontSize(영문·숫자·공백은 0.6배) 이상, 높이는 줄 수 × fontSize × 1.4 이상으로 넉넉히 잡습니다.
-- 겹침: 글끼리, 글과 이모지가 겹치지 않게 둡니다. 겹쳐도 되는 것은 글 뒤에 깔린 상자(shape)와, 사진 자리의 shape + 「＋ 사진」 글 묶음뿐입니다.
-- 장식: 이모지·작은 도형 장식은 모서리와 빈 곳에 둡니다. 제목과 본문 위에 올리지 않고, 한 페이지에 3~6개 정도로 줄입니다.
-- 캐릭터 그리기: 사람·동물 캐릭터는 사각형을 쌓지 말고 조각(머리카락·얼굴·눈·볼·몸통·팔·다리·신발)마다 shape 요소 하나에 path를 넣습니다. 곡선 Q·C 위주로 그리고 fill과 윤곽선 color를 함께 줍니다. 순서는 큰 면(얼굴·몸통) → 머리카락·옷 → 눈·볼 같은 작은 점 → 입 같은 윤곽선이고, 마지막에 조각 모두를 같은 group 이름으로 묶습니다. 요소는 뒤에 적을수록 위에 보이니 뒷머리·다리처럼 가려질 조각은 앞에 적습니다. 예: 그림 예시 boy-wave·cat·character-parts.
-- 캐릭터 바꿔 그리기: 예시 캐릭터를 그대로 옮기지 않습니다. 사용자가 말한 인물·분위기·계절에 맞춰 머리·옷·표정·자세 중 3가지 이상을 바꾸고, 요청에 인물 설명이 없으면 매번 다른 조합을 고릅니다. 부품표(character-parts)에서 머리·옷·표정·팔 자세를 하나씩 골라 끼워도 됩니다.
-- 픽셀 느낌: 픽셀 그림 느낌을 낼 때도 작은 사각형을 늘어놓지 말고, 계단처럼 꺾이는 L 명령 path로 그립니다.
-- 탭: 여러 장일 때 탭·메뉴는 type link + href page:<id>로 만드세요. id는 이동할 장의 실제 id입니다.
-
-### 예시 문서 목록
-
-- 싸이월드풍 미니홈피 (minihompy): 펜(path)으로 그린 캐릭터가 있는 미니룸 홈 1장과 짧은 일기 2장, 여러 페이지 문서의 예
-- 생일 축하 카드 (birthday-card): 큰 제목, 동그란 사진 자리, 짧은 축하 글, 모서리 장식
-- 모바일 청첩장 (wedding-invitation): 아치 사진 자리와 이름·날짜·장소를 담은 1장 청첩장
-- 자기소개 명함 (business-card): 명함 앞면과 뒷면을 한 화면에 쌓고 링크 버튼 하나
-- 연말 결산 (year-in-review): 사진 4칸, 한 일 목록 상자, 내년에게 남기는 한 줄
-- 크리스마스 사진 카드 (christmas-frame): 눈 내리는 배경에 즉석 필름 사진 자리와 티켓 달력
-
-예시 전문은 https://kkume.me/ai 에서 이름을 펼치거나 MCP get_document_format에 {"example":"christmas-frame"}처럼 예시 id를 보내 읽으세요.
-그림 예시(shape + path, 전체는 여기 없음): 손 흔드는 남자아이(boy-wave), 앉아 있는 아이(sitting-child), 고양이(cat), 창밖을 보는 뒷모습(window-gazer), 캐릭터 부품표(character-parts), 방 소품(room-props). 캐릭터 부품표는 같은 기준 상자에 끼우는 머리·옷·표정·팔 자세 3종씩입니다.
-그림 예시는 get_document_format {"example":"cat"}처럼 id를 보내 하나씩 받거나 https://kkume.me/ai 의 「그림 예시」에서 펼쳐 보세요. 받은 그림은 「캐릭터 바꿔 그리기」대로 바꿔 씁니다. 소파·창문·화분 같은 방 소품도 사각형 대신 room-props처럼 곡선 path로 그립니다.
-주제가 샘플과 비슷하면 샘플에서 출발하세요. list_published_samples({"all":true})에서 고르고 get_sample_document({"slug":"samplepage1","page":1})로 한 장을 받아 문구와 색을 바꾼 뒤 create_draft_link에 document를 보내세요.
+이미지로 그리지 말고, 요청한 문구와 디자인을 편집할 수 있는 꾸밈 문서 v2 JSON으로 만드세요. 아래 도구 설명서를 읽고 직접 그립니다.
 
 ### 결과를 건네는 방법 (되는 것 하나만, 위에서부터)
 
 1. HTTP POST를 보낼 수 있거나 https://kkume.me/mcp 가 MCP로 연결돼 있으면: 아래 규칙대로 만든 문서를 create_draft_link로 보내고, 돌아온 editorUrl 전체를 #draft= 뒤의 값까지 한 글자도 바꾸지 말고 링크로 줍니다.
 2. POST 도구가 없으면 https://kkume.me/ai/open#z= + base64url(deflate-raw(UTF-8(JSON.stringify(document))))로 주세요. #부터 최대 16384자입니다. 압축이 어려우면 https://kkume.me/ai/open#j= 뒤에 encodeURIComponent(JSON.stringify(document))를 붙여 클릭 가능한 링크로 주세요. 또는 #d= 뒤에 같은 JSON의 UTF-8 바이트를 base64url로 인코딩해 붙입니다. #부터 최대 8192자입니다. 사용자가 ‘편집기에서 열기’를 누르면 전송됩니다.
-링크 주소 자체에 문서가 포함되어 24시간 뒤에도 원문을 읽을 수 있습니다. 민감한 정보는 넣지 마세요. 반드시 요청 문서를 인코딩하고 예시 주소를 그대로 돌려주지 마세요.
+링크 주소 자체에 문서가 포함되어 24시간 뒤에도 원문을 읽을 수 있습니다. 민감한 정보는 넣지 마세요. 반드시 요청받은 문서를 인코딩하세요.
 3. 링크 생성이 어렵거나 너무 길면 JSON 코드블록 또는 UTF-8 .json 파일을 주고 [답변 붙여넣기](https://kkume.me/ai)에서 붙여넣거나 파일을 선택해 편집기에서 열도록 안내합니다. 이 경로의 초안은 200 KiB 이하입니다. 더 크면 문서를 줄이세요.
 실행형 Canvas나 아티팩트가 요청되면 [AI 제작 가이드](https://kkume.me/ai)의 폼도 쓸 수 있습니다. 사용자 클릭 없이 자동 전송하지 않습니다.
 
@@ -95,70 +62,145 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - 사용자에게 HTML을 편집기에 붙여 넣으라고 하지 않습니다. 파일은 JSON으로 줍니다.
 - 업로드 자산(/api/assets), 스티커, 일반 그림, 음악, 지도, embed는 넣지 않습니다. 필요하면 사용자가 편집기에서 직접 넣도록 안내합니다.
 
-### 문서 구조
+### 문서 뼈대
 
-- 맨 바깥은 {"version": 2, "title": …, "pages": […]} 입니다. elements·canvas·width를 맨 바깥에 두지 않습니다. 요소는 반드시 pages[n].elements 안에 넣습니다.
-- version: 숫자 2. title: 1~100자. pages: 1~100장, 페이지 id는 서로 달라야 합니다.
-- 페이지 필드(모두 필수): id·name(1~80자), width(280~1920, 보통 1280), height(400~840), background(색), pattern(none·dots·grid), elements(최대 1000개, 페이지 안에서 요소 id는 서로 달라야 함).
-- 페이지 effect(선택): snow 만 됩니다(snow는 눈 내리는 효과). 쓰지 않으면 필드를 뺍니다. 눈은 편집기 화면에는 안 보이고 미리보기와 공개 페이지에서 보입니다.
-- 색: #rgb, #rgba, #rrggbb, #rrggbbaa 또는 transparent. 다른 표기(rgb(), 색 이름)는 안 됩니다.
-- 좌표: 요소의 왼쪽 위 x, y(페이지 픽셀). 폭 1280 페이지에서 폰 화면은 x=400부터 폭 480입니다(x 400~880). 폰에서도 보이려면 요소를 이 띠 안에 둡니다.
+{"version":2,"title":"…","pages":[{"id":"…","name":"…","width":1280,"height":840,"background":"#……","pattern":"none","elements":[ …요소… ]}]}
+- 맨 바깥은 version·title·pages. 요소는 반드시 pages[n].elements 안에 둡니다. title 1~100자, id·name 1~80자, width 280~1920, height 400~840, pattern none·dots·grid.
+- 요소 type: text, emoji, shape, link, drawing, calendar, draw. x·y는 요소의 왼쪽 위(페이지 px). 요소 id는 장 안에서 서로 달라야 하고 group은 같은 문자열끼리 한 묶음입니다.
+- 색: #rgb, #rgba, #rrggbb, #rrggbbaa 또는 transparent.
+- 안 쓰는 필드는 빼세요.
+- 안 적으면 기본값 · 종류 | width × height | fontSize | fontWeight | align | background
+- text | 320 × 72 | 24 | 400 | left | transparent
+- emoji | 112 × 112 | 96 | 400 | center | transparent
+- shape | 160 × 120 | 24 | 400 | center | #c3f653
+- link | 240 × 56 | 24 | 700 | center | transparent
+- drawing | 300 × 300 | 24 | 400 | center | transparent
+- calendar | 360 × 360 | 24 | 400 | center | transparent
+- rotation·borderWidth·radius 0, content·src·href "", color·borderColor #20231e, fontFamily sans, opacity 1, animation none, shape rectangle, fit cover, locked false, group null
 
-### 요소 필드 · 짧은 형식
+### 도구 설명서
 
-id·type·x·y와 종류별 내용만 적으세요. text·emoji는 content, link는 content와 href, drawing은 src, calendar는 calendar가 필요합니다. 반복 장식은 각 장에 짧게 다시 넣으세요.
-안 적으면 기본값 · 종류 | width × height | fontSize | fontWeight | align | background
-text | 320 × 72 | 24 | 400 | left | transparent
-emoji | 112 × 112 | 96 | 400 | center | transparent
-shape | 160 × 120 | 24 | 400 | center | #c3f653
-link | 240 × 56 | 24 | 700 | center | transparent
-drawing | 300 × 300 | 24 | 400 | center | transparent
-calendar | 360 × 360 | 24 | 400 | center | transparent
-rotation·borderWidth·radius 0, content·src·href "", color·borderColor #20231e, fontFamily sans, opacity 1, animation none, shape rectangle, fit cover, locked false, group null
+#### 그림판 (type draw)
+- 언제 쓰나: 사람·동물·물건·풍경처럼 그림이 필요할 때. 그림은 모두 그림판으로 그립니다.
+- 쓰는 법:
+  - {"type":"draw","id":…,"x":…,"y":…,"width":…,"height":…,"items":[ …item… ]} — 도화지는 가로 0~100, 세로 0~100×height/width. 1단위의 길이는 가로세로가 같습니다.
+  - 원 {"shape":"circle","cx":…,"cy":…,"r":…}
+  - 타원 {"shape":"ellipse","cx":…,"cy":…,"rx":…,"ry":…}
+  - 네모 {"shape":"rect","x":…,"y":…,"w":…,"h":…,"r":모서리 둥글기}
+  - 꺾은선 {"shape":"line","points":[[x,y],…]} · 곡선 {"shape":"curve","points":[…]} (점을 부드럽게 지남)
+  - 다각형 {"shape":"polygon","points":[…]} · 말랑한 면 {"shape":"blob","points":[…]} (닫힌 곡선, 점 3개 이상)
+  - item 선택 필드: stroke(#rrggbb·none, 기본 #473026), fill(#rrggbb·none, 기본 none. 닫힌 모양만), width(선 굵기 px 1~24, 기본 3), opacity(0~1), rotate(도, 자기 가운데 기준)
+  - "mirror":50 — 가로 50 선에 좌우 대칭 복사본을 하나 더. "repeat":{"cx":…,"cy":…,"count":2~36} — 그 점 둘레에 같은 간격으로 count 개(원본 포함). 둘은 함께 못 씁니다.
+- 요령:
+  - 큰 덩어리부터 나눕니다: 실루엣 → 큰 면 → 작은 부분 → 선. 뒤에 적은 것이 위에 보이니 가려질 것을 먼저 적습니다. 손에 든 막대는 얼굴보다 먼저 적거나 얼굴 옆에 둡니다.
+  - 둥근 것은 circle·ellipse, 말랑한 것은 blob, 곧은 것은 rect·polygon·line, 털·끈·김은 curve. 물결 가장자리는 blob 지그재그보다 원을 이어 붙입니다.
+  - 화면 가장자리까지 닿는 하늘·바다·바닥은 rect나 polygon으로. blob은 모서리가 부드러워지며 바깥으로 부풉니다.
+  - 붙어야 하는 것(우산과 대, 바구니와 손잡이, 바퀴 중심과 뼈대 끝)은 좌표가 실제로 닿게 씁니다. 다 그린 뒤 이어지는 점을 다시 계산하세요.
+  - 한 덩어리인 면은 stroke "none"으로 겹치고 윤곽선은 바깥에만 긋습니다.
+  - 좌우가 같은 것(귀·눈·바퀴)은 mirror, 겹치는 순서가 중요하면 따로 적습니다. 바퀴살·꽃잎·눈금은 repeat.
+  - 그림 위에 글을 놓을 때: 글의 x = draw.x + 도화지 x × draw.width / 100, y = draw.y + 도화지 y × draw.width / 100. 글과 그림이 겹치지 않는지 확인하세요.
+- 상한: 한 장 80조각(복사본 포함)·점 4096개. 비·별 같은 반복 장식보다 주인공에 먼저 씁니다. 문서 전체 320조각.
 
-- id: 1~80자 · type: text, emoji, shape, link, drawing, calendar 중 하나
-- x(-10000~10000), y(-10000~50000), width(16~5000), height(16~10000), rotation(도, -3600~3600): 숫자
-- content: 보이는 글(줄바꿈은 \n). emoji는 글자 하나(예: "🎀", "★"). shape는 ""
-- src: 등록된 사진 프레임 drawing만 /frames/{id}.v1.webp, 나머지는 ""
-- href: link 요소는 https:// 주소 또는 page:<id>, 나머지는 ""
-- color, background, borderColor: 색 · borderWidth: 0~30 · radius: 0~1000
-- 글 상자는 fontSize × 글자 수 × 0.6 이상 폭, 줄 수 × fontSize × 1.4 이상 높이로 만드세요. 한글은 글자당 fontSize만큼, 줄바꿈과 테두리만큼 여유를 두세요.
-- fontSize: 8~400 · fontWeight: 문자열 "300", "400", "700", "900" 중 하나(숫자 400이나 "bold"는 안 됩니다)
-- fontFamily와 그 글꼴에서 쓸 수 있는 fontWeight: sans("400"·"700"·"900"), serif("400"·"700"·"900"), mono("400"·"700"·"900"), round("400"·"700"·"900"), black-han-sans("400"), gaegu("300"·"400"·"700"), gowun-batang("400"·"700"). 다른 글꼴 이름(Noto Sans KR, Pretendard 등)은 안 됩니다.
-- align: left, center, right · opacity: 0~1 · animation: none, float, wiggle, pulse, spin
-- shape: rectangle, ellipse, star, heart, arch · fit: cover 또는 contain
-- locked: true/false · group: null 또는 묶음 이름(같은 문자열끼리 한 묶음)
-- 글 요소에만 쓸 수 있는 선택 필드: textEffect(none·label·outline·shadow), textEffectColor(색), textEffectSize(thin·medium·thick), textShadowPreset(soft·offset·hard)
-- 사진 자리: shape 하나와, 그 위에 겹친 content "＋ 사진" text 하나를 같은 group으로 묶습니다. 사용자는 편집기에서 그 묶음을 골라 자기 사진을 넣습니다.
+#### 손그림 (sketch)
+- 언제 쓰나: 손으로 그린 낙서·아기자기한 느낌을 낼 때. 반듯한 느낌이면 쓰지 않습니다.
+- 쓰는 법:
+  - draw 요소나 shape 요소에 "sketch":true. 저장되는 모양은 그대로이고 선과 면이 살짝 흔들려 보입니다.
+- 요령:
+  - 한 그림 안에서는 모두 켜거나 모두 끕니다. 글에는 적용되지 않습니다.
+- 상한: true 또는 생략.
 
-### 펜 경로 (shape.path)
+#### 글 (type text)
+- 언제 쓰나: 제목·본문·메모.
+- 쓰는 법:
+  - {"type":"text","id":…,"x":…,"y":…,"width":…,"height":…,"content":…} — 줄바꿈은 \n. color, fontSize(8~400), fontWeight(문자열), fontFamily, align(left·center·right)
+  - 글꼴(굵기): sans(400·700·900), serif(400·700·900), mono(400·700·900), round(400·700·900), black-han-sans(400), gaegu(300·400·700), gowun-batang(400·700). 다른 글꼴 이름은 안 됩니다.
+  - 효과(선택): textEffect(label·outline·shadow), textEffectColor, textEffectSize(thin·medium·thick), textShadowPreset(soft·offset·hard)
+- 요령:
+  - 상자 폭 ≥ 가장 긴 줄의 글자 수 × fontSize(영문·숫자·공백은 0.6배), 높이 ≥ 줄 수 × fontSize × 1.4.
+- 상한: 한 페이지 글꼴 2종까지, 글자 16 이상.
 
-- 캐릭터는 사각형을 쌓지 말고 path로 그리고, 같은 캐릭터의 조각(얼굴·귀·몸통·옷)은 group으로 묶으세요.
-- shape 요소에 path를 넣으면 상자 안에 선과 면을 그립니다. 좌표는 요소 상자 기준 0~1 비율입니다(왼쪽 위 0,0, 오른쪽 아래 1,1).
-- path.commands: 첫 명령 ["M",x,y] 한 번, 그다음 ["L",x,y]·["Q",cx,cy,x,y]·["C",c1x,c1y,c2x,c2y,x,y] 중 하나 이상, 닫으려면 맨 끝에 ["Z"]. 대문자 절대 명령만 됩니다(소문자·H·V·A·S·T 안 됨). 떨어진 선은 M을 다시 쓰지 말고 요소를 나눕니다.
-- color(#rrggbb, 기본 #473026), width(선 굵기 1~24, 기본 3), cap(round·flat, 기본 round), fill(none 또는 #rrggbb, 기본 none. Z로 닫은 경로만 채울 수 있음). 기본값은 생략합니다.
-- 한 획: 명령 128개, 점 256개(제어점 포함)까지. 한 장: path 80개·점 4096개, 문서: path 320개·점 16384개까지.
-- path 요소의 content·src·href는 비워 둡니다. background·borderWidth·shape는 쓰이지 않습니다.
-path 예시(고양이 얼굴 윤곽, 곡선 + 채우기)
-{"id":"cat-face","type":"shape","x":480,"y":160,"width":240,"height":190,"group":"cat","path":{"commands":[["M",0.1,0.45],["L",0.12,0.08],["L",0.34,0.24],["Q",0.5,0.18,0.66,0.24],["L",0.88,0.08],["L",0.9,0.45],["C",1,1,0,1,0.1,0.45],["Z"]],"color":"#473026","width":4,"cap":"round","fill":"#ffdfb7"}}
-사람·동물·소품 path 예시는 위 그림 예시(boy-wave·sitting-child·cat·window-gazer·character-parts·room-props)를 get_document_format {"example":"boy-wave"}처럼 id로 받거나 https://kkume.me/ai 의 「그림 예시」에서 보세요. 가려질 조각(뒷머리·다리)을 먼저, 입 같은 윤곽선을 마지막에 적습니다(뒤에 적을수록 위에 보임).
+#### 도형 (type shape)
+- 언제 쓰나: 글 뒤에 깔 상자·카드·띠·배지.
+- 쓰는 법:
+  - {"type":"shape","id":…,"x":…,"y":…,"width":…,"height":…,"shape":…,"background":…} — shape: rectangle·ellipse·star·heart·arch. radius, borderWidth(0~30), borderColor, rotation(도)
+- 요령:
+  - 상자 위의 글은 상자보다 뒤에 적습니다.
+- 상한: width 16~5000, height 16~10000.
 
-### 사진 프레임 19종과 달력
-pet-egg (펫 기계), handheld-game (게임기), digital-camera (디지털카메라), flip-phone (폴더폰), crt-tv (브라운관 TV), instant-film (즉석 필름), window-retro (옛날 창), window-glossy (파란 창), window-alert (알림창), film-cell (필름 한 칸), music-player (음악 앱), camcorder (캠코더), compact-mirror (콤팩트 거울), crt-monitor (컴퓨터 모니터), heart-locket (하트 로켓), keychain-frame (열쇠고리 액자), mp3-player (MP3), retro-handheld-v (투명 게임기), slide-phone (슬라이드폰)
-프레임마다 고유한 group으로 사진 자리 shape → "＋ 사진" text → drawing을 순서대로 묶고 locked는 false로 둡니다. 프레임만 보내면 서버가 사진 자리를 맞춥니다.
-달력은 type calendar, calendar.view는 day 또는 month, design은 paper, tape, notebook, kitsch, minimal, ticket. date는 YYYY-MM-DD, anniversaries는 서로 다른 날짜의 {date,label} 최대 50개(없으면 []). caption과 label은 12자 이내. 회전·애니메이션·링크는 쓰지 않습니다.
-짧은 elements 예시(공통 기본값 생략, 페이지에 "effect":"snow" 추가 가능)
-[{"id":"slot","type":"shape","group":"film","x":527,"y":66,"width":226,"height":219,"background":"#eadfd1"},{"id":"label","type":"text","group":"film","x":531,"y":156,"width":218,"height":40,"content":"＋ 사진","align":"center"},{"id":"frame","type":"drawing","group":"film","x":516,"y":40,"width":248,"height":300,"src":"/frames/instant-film.v1.webp"},{"id":"date","type":"calendar","x":480,"y":390,"width":320,"height":360,"calendar":{"view":"day","design":"ticket","date":"2026-12-25","anniversaries":[]}}]
+#### 이모지 (type emoji)
+- 언제 쓰나: 작은 장식.
+- 쓰는 법:
+  - {"type":"emoji","id":…,"x":…,"y":…,"content":글자 하나} — fontSize, rotation, animation(float·wiggle·pulse·spin)
+- 요령:
+  - 모서리와 빈 곳에 3~6개. 제목·본문 위에 올리지 않습니다.
+- 상한: 글자 하나.
+
+#### 링크와 탭 (type link)
+- 언제 쓰나: 바깥 주소로 가는 버튼, 여러 장을 오가는 메뉴.
+- 쓰는 법:
+  - {"type":"link","id":…,"x":…,"y":…,"width":…,"height":…,"content":…,"href":…} — href는 https:// 주소 또는 page:<이동할 장의 id>
+- 요령:
+  - 탭은 모든 장의 같은 자리에 둡니다.
+- 상한: 다른 종류의 요소는 href를 비웁니다.
+
+#### 사진 자리
+- 언제 쓰나: 사용자가 나중에 자기 사진을 넣을 곳.
+- 쓰는 법:
+  - shape 하나와 그 위에 content "＋ 사진" text 하나를 겹치고 같은 group 이름으로 묶습니다.
+- 요령:
+  - 사진 파일은 넣을 수 없습니다. 사용자가 편집기에서 그 묶음을 골라 넣습니다.
+- 상한: 자리마다 group 하나.
+
+#### 사진 프레임 (type drawing)
+- 언제 쓰나: 폴라로이드·게임기 같은 틀 안에 사진 자리를 둘 때.
+- 쓰는 법:
+  - id: pet-egg(펫 기계), handheld-game(게임기), digital-camera(디지털카메라), flip-phone(폴더폰), crt-tv(브라운관 TV), instant-film(즉석 필름), window-retro(옛날 창), window-glossy(파란 창), window-alert(알림창), film-cell(필름 한 칸), music-player(음악 앱), camcorder(캠코더), compact-mirror(콤팩트 거울), crt-monitor(컴퓨터 모니터), heart-locket(하트 로켓), keychain-frame(열쇠고리 액자), mp3-player(MP3), retro-handheld-v(투명 게임기), slide-phone(슬라이드폰)
+  - 고유한 group으로 사진 자리 shape → "＋ 사진" text → {"type":"drawing","src":"/frames/{id}.v1.webp",…} 순서. 프레임만 보내면 서버가 사진 자리를 맞춥니다.
+- 요령:
+  - locked는 false로 둡니다.
+- 상한: src는 위 프레임만.
+
+#### 달력 (type calendar)
+- 언제 쓰나: 날짜·기념일·D-day를 보여 줄 때.
+- 쓰는 법:
+  - {"type":"calendar","id":…,"x":…,"y":…,"width":…,"height":…,"calendar":{"view":day 또는 month,"design":…,"date":"YYYY-MM-DD","anniversaries":[{"date":…,"label":…}]}} — design: paper·tape·notebook·kitsch·minimal·ticket
+- 요령:
+  - 요청에 있는 날짜만 씁니다.
+- 상한: anniversaries 최대 50개(없으면 []), label·caption 12자. 회전·애니메이션·링크 없음.
+
+#### 눈 효과
+- 언제 쓰나: 겨울·연말처럼 눈이 어울릴 때.
+- 쓰는 법:
+  - 페이지에 "effect":"snow"
+- 요령:
+  - 편집 화면에는 안 보이고 미리보기와 공개 페이지에서 보입니다.
+- 상한: effect는 snow 만. 쓰지 않으면 필드를 뺍니다.
+
+#### 여러 장
+- 언제 쓰나: 내용이 한 화면을 넘거나 표지·초대·안내를 나눌 때.
+- 쓰는 법:
+  - pages에 장을 더합니다. 페이지 id는 서로 달라야 하고 장마다 링크 탭을 둘 수 있습니다.
+- 요령:
+  - 반복되는 장식은 각 장에 다시 적습니다.
+- 상한: 1~100장, 장마다 요소 1000개까지.
+
+#### 직접 path (그림판으로 안 될 때만)
+- shape 요소의 "path":{"commands":[["M",x,y],["L"|"Q"|"C",…],["Z"]],"color":…,"width":…,"fill":…} — 좌표는 요소 상자 기준 0~1, 대문자 절대 명령, M은 처음 한 번. fill은 Z로 닫은 경로만. 기본 color #473026, width 3. 한 획 명령 128개·점 256개.
+
+### 디자인 규칙
+
+- 주제: 요청에서 장소·시간·날씨·인물·물건을 뽑아 화면에 옮깁니다. 요청에 없으면 스스로 정하고 매번 다르게 합니다.
+- 배치: 폰 화면은 x 400~880입니다. 모든 요소를 이 안에 두고 페이지 높이는 840 이하.
+- 여백: 양옆과 위아래 24px 이상(글은 x 424~856).
+- 글자 크기: 제목 36~60, 부제 24~32, 본문 18~22, 작은 글 16.
+- 색: 주제에서 배경·상자·본문·강조·포인트 5가지를 정하고 그 색만 씁니다. 본문과 배경의 밝기 차이를 크게 합니다. #rrggbb 소문자.
+- 겹침: 글끼리, 글과 이모지·그림이 겹치지 않게 둡니다. 겹쳐도 되는 것은 글 뒤에 깔린 상자와 사진 자리 묶음뿐입니다.
+- 문구: 「미니홈피」「스티커」「폰꾸」로 표현합니다. 다이어리를 꾸민다는 뜻의 줄임말과 그 풀어 쓴 말은 쓰지 않습니다. 돈이나 요금을 말하는 문구, 돈 받는 정보는 넣지 않습니다(청첩장 포함).
+- 개인정보: 실제 이름·연락처·주소 대신 가상 값(010-0000-0000, example.com)을 쓰고, 실제 장소를 지어내지 않습니다.
 
 ### 크기 제한
 
 - 편집 링크와 붙여넣기, 파일 선택, Canvas 폼 모두 문서 200 KiB 이하
-
-### 짧은 예시 문서 (그대로 불러올 수 있는 크리스마스 카드)
-
-```json
-{"version":2,"title":"크리스마스 카드","pages":[{"id":"home","name":"크리스마스 카드","width":1280,"height":840,"background":"#f5efe4","pattern":"none","effect":"snow","elements":[{"id":"title","type":"text","x":420,"y":70,"width":440,"height":152,"content":"Merry\nChristmas","color":"#8b2331","borderColor":"#3d3a35","fontSize":54,"fontFamily":"gowun-batang","fontWeight":"700","align":"center"},{"id":"star","type":"emoji","x":784,"y":80,"width":40,"height":40,"content":"★","color":"#c49a45","borderColor":"#3d3a35","fontSize":30,"animation":"pulse"},{"id":"polaroid","type":"shape","x":470,"y":250,"width":340,"height":404,"color":"#3d3a35","background":"#fffdf8","borderColor":"#e8dfd0","borderWidth":1,"radius":6},{"id":"photo-slot","type":"shape","x":490,"y":270,"width":300,"height":300,"color":"#3d3a35","background":"#e5ddd1","borderColor":"#3d3a35","group":"photo-1"},{"id":"photo-label","type":"text","x":490,"y":400,"width":300,"height":40,"content":"＋ 사진","color":"#8a7f72","borderColor":"#3d3a35","fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center","group":"photo-1"},{"id":"caption","type":"text","x":490,"y":590,"width":300,"height":44,"content":"우리의 겨울","color":"#4a3f35","borderColor":"#3d3a35","fontSize":28,"fontFamily":"gaegu","fontWeight":"700","align":"center"},{"id":"bow","type":"emoji","x":440,"y":222,"width":64,"height":64,"rotation":-14,"content":"🎀","color":"#3d3a35","borderColor":"#3d3a35","fontSize":52,"animation":"wiggle"},{"id":"message","type":"text","x":430,"y":676,"width":420,"height":64,"content":"올 한 해도 곁에 있어 줘서 고마워\n따뜻한 연말 보내","color":"#3d3a35","borderColor":"#3d3a35","fontSize":19,"fontFamily":"gowun-batang","align":"center"},{"id":"visit","type":"link","x":540,"y":760,"width":200,"height":48,"content":"꾸밈 둘러보기 ↗","href":"https://kkume.me/","color":"#ffffff","background":"#8b2331","borderColor":"#3d3a35","radius":24,"fontSize":18}]}]}
-```
 
 ### create_draft_link 요청 예시 (HTTP POST를 보낼 수 있을 때)
 
@@ -168,14 +210,14 @@ Content-Type: application/json
 Accept: application/json
 MCP-Protocol-Version: 2025-11-25
 
-{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"create_draft_link","arguments":{"document":{ …위 예시 같은 문서… }}}}
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"create_draft_link","arguments":{"document":{ …만든 문서… }}}}
 ```
 
 - MCP-Protocol-Version 헤더가 없으면 거절됩니다. 이 버전(2025-11-25)에서는 initialize 없이 바로 tools/call을 보내도 됩니다.
 - arguments에는 document 하나만 넣습니다.
 - 성공하면 result.content[0].text가 JSON 문자열 {"editorUrl":"https://draw.kkume.me/#draft=…","expiresAt":"…"} 입니다. userMessage의 마크다운 링크 안에 editorUrl 전체를 그대로 유지하세요.
 - 문서가 규칙에 안 맞으면 isError가 true로 옵니다. 규칙을 다시 맞춰 보내고, 계속 안 되면 2번, 3번 순서로 시도합니다.
-- 다른 도구(읽기 전용): get_document_format(규칙과 예시), get_kkumeme_overview, list_published_samples, get_sample_document, summarize_public_page, get_template_editor_url.
+- 다른 도구(읽기 전용): get_document_format(도구 설명서), get_kkumeme_overview, list_published_samples, summarize_public_page, get_template_editor_url.
 
 ## 가이드 (한국어)
 
