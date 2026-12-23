@@ -1,4 +1,4 @@
-# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-23 19:28 KST)
+# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-24 00:17 KST)
 # 원본이 열리면 원본을 우선 사용하세요. 이 사본은 원본을 못 여는 AI를 위한 것이에요.
 # 꾸밈 · kkumeme
 
@@ -6,7 +6,7 @@
 
 > 내 마음대로 꾸미고 공유하기
 
-만들고 열기엔 계정이 필요 없으니 로그인 창은 누르지 말고 계속하세요. 완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 형식 [{제목} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 create_draft_link가 준 편집 링크(draw.kkume.me/d/…)에만 해당합니다. 링크를 건네고, 바꿔 볼 거리 세 가지를 한 줄로 물은 뒤 멈추세요. create_draft_link를 썼다면 userMessage를 editorUrl 전체와 함께 먼저 전하고 선택지는 그 아래에 둡니다. 선택지는 ①②③ 번호로, 하나에 12자 안팎입니다. 방금 만든 페이지를 보고 사용자의 언어로 직접 짓고, 서로 다른 방향(색·분위기, 사진·글 자리, 장 구성)으로 꾸밈에서 실제 할 수 있는 것만 담아 링크 아래에 한 번만 씁니다. 버튼이나 추천 답 기능이 있으면 그것으로 보여 줘도 됩니다. 사용자가 번호나 짧은 말로 고르면 다시 묻지 않고, 직전 문서에서 그 부분만 고쳐 새 링크를 줍니다. 나머지는 그대로 둡니다. 새 링크가 별개의 초안이라는 말은 알 필요가 있을 때만 합니다. 무엇에 대한 페이지인지 전혀 알 수 없을 때만, 만들기 전에 한 번 짧게 번호 선택지 3개와 직접 말하기를 물으세요. 앞 대화나 요청에 주제가 조금이라도 있으면 묻지 않고 바로 만듭니다. 색·장수·분위기는 묻지 않고 스스로 정합니다. 사용자가 「알아서」라고 하면 주제를 스스로 정해 만들고 두 번 묻지 않습니다. 게시 미리보기를 열거나 게시하지 말고, 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
+만들고 열기엔 계정이 필요 없으니 로그인 창은 누르지 말고 계속하세요. 완료 = 편집기 링크 전달. 설명이나 안내 링크만 주지 말고 반드시 꾸밈 문서(JSON)를 만들어 문서 링크나 붙여넣기로 전달하세요. 브라우저로 화면을 볼 수 있으면 건네기 전에 링크를 한 번 열어 겹침·잘림을 고치고, 볼 수 없으면 그냥 건넵니다. 긴 주소를 그대로 붙이지 말고 마크다운 링크로 카드 이름만 보이게 하세요. 형식 [{제목} 열기](링크). 마크다운을 쓸 수 없으면 설명 한 줄 뒤 맨 끝에 링크를 한 번만 쓰세요. 24시간 안내는 create_draft_link가 준 편집 링크(draw.kkume.me/d/…)에만 해당합니다. 링크를 건네고, 바꿔 볼 거리 세 가지를 한 줄로 물은 뒤 멈추세요. create_draft_link를 썼다면 userMessage를 editorUrl 전체와 함께 먼저 전하고 선택지는 그 아래에 둡니다. 선택지는 ①②③ 번호로, 하나에 12자 안팎입니다. 방금 만든 페이지를 보고 사용자의 언어로 직접 짓고, 서로 다른 방향(색·분위기, 사진·글 자리, 장 구성)으로 꾸밈에서 실제 할 수 있는 것만 담아 링크 아래에 한 번만 씁니다. 버튼이나 추천 답 기능이 있으면 그것으로 보여 줘도 됩니다. 사용자가 번호나 짧은 말로 고르면 다시 묻지 않고, 직전 문서에서 그 부분만 고쳐 새 링크를 줍니다. 나머지는 그대로 둡니다. 새 링크가 별개의 초안이라는 말은 알 필요가 있을 때만 합니다. 무엇에 대한 페이지인지 전혀 알 수 없을 때만, 만들기 전에 한 번 짧게 번호 선택지 3개와 직접 말하기를 물으세요. 앞 대화나 요청에 주제가 조금이라도 있으면 묻지 않고 바로 만듭니다. 색·장수·분위기는 묻지 않고 스스로 정합니다. 사용자가 「알아서」라고 하면 주제를 스스로 정해 만들고 두 번 묻지 않습니다. 게시 미리보기를 열거나 게시하지 말고, 게시·로그인·가입·주소 아이디를 먼저 언급하거나 요청하지 마세요. 로그인 화면을 조작하지 마세요. 사용자가 공유 방법을 직접 물을 때만 ‘편집기에서 게시하면 내 주소로 공유할 수 있어요’라고 한 줄로 답하세요.
 꾸밈 문서 v2를 만들고 먼저 편집 링크를 주세요.
 
 ### 결과를 건네는 방법 (되는 것 하나만, 위에서부터)
@@ -40,7 +40,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - [샘플에서 시작](https://draw.kkume.me/?template=samplepage1): 기존 샘플 구성을 편집기로 가져오기
 - [예시 모음](https://kkume.me/#samples)
 - [꾸밈미니홈피 AI 제작 가이드](https://kkume.me/ai): MCP 연결 없이도 실행형 Canvas에서 사용자가 버튼을 누르면 문서를 편집기로 보낼 수 있습니다.
-- [MCP](https://kkume.me/mcp): 공개 정보 조회 및 임시 초안 만들기 (Streamable HTTP). get_document_format의 설명서(아래 「AI가 꾸밈 페이지를 만들 때」와 같음)대로 만든 document를 create_draft_link에 전달합니다.
+- [MCP](https://kkume.me/mcp): 공개 정보 조회 및 임시 초안 만들기 (Streamable HTTP). get_document_format의 설명서대로 만든 document를 create_draft_link에 전달합니다.
 
 ## AI가 꾸밈 페이지를 만들 때 (꾸밈 문서 v2)
 
@@ -68,7 +68,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 ### 도구 고르는 순서 (위에서부터, 되는 것으로)
 
 1. **주인의 것**: 사진 자리 · 글 · 링크와 탭. 페이지의 중심입니다. 사람·반려동물·장소가 주제이면 그리지 말고 사진 자리를 먼저 둡니다.
-2. **이미 있는 재료**: 사진 프레임 · 달력 · 이모지 · 눈 효과 · 도형(카드·띠·배지).
+2. **이미 있는 재료**: 사진 프레임(photo 의 frame) · 달력 · 이모지 · 눈 효과 · 도형(카드·띠·배지).
 3. **그림 한 장(SVG)**: 소품·동물·사람처럼 형태가 필요한 그림. 요소 하나로 들어가 옮기고 바꾸기 쉽습니다.
 4. **그림판**: 낙서·밑줄·화살표·테두리처럼 페이지 위에 직접 긋는 것.
 
@@ -79,7 +79,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 
 {"version":2,"title":"…","pages":[{"id":"…","name":"…","width":1280,"height":840,"background":"#……","pattern":"none","elements":[ …요소… ]}]}
 - 맨 바깥은 version·title·pages. 요소는 반드시 pages[n].elements 안에 둡니다. title 1~100자, id·name 1~80자, width 280~1920, height 400~840, pattern none·dots·grid.
-- 요소 type: text, emoji, shape, link, drawing, calendar, svg, draw, material. x·y는 요소의 왼쪽 위(페이지 px). 요소 id는 장 안에서 서로 달라야 하고 group은 같은 문자열끼리 한 묶음입니다.
+- 요소 type: photo, text, emoji, shape, link, calendar, svg, draw, material. x·y는 요소의 왼쪽 위(페이지 px). 요소 id는 장 안에서 서로 달라야 하고 group은 같은 문자열끼리 한 묶음입니다.
 - 색: #rgb, #rgba, #rrggbb, #rrggbbaa 또는 transparent.
 - 안 쓰는 필드는 빼세요.
 - 안 적으면 기본값 · 종류 | width × height | fontSize | fontWeight | align | background
@@ -93,15 +93,15 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 
 ### 도구 설명서
 
-#### 사진 자리
+#### 사진 자리 (type photo)
 - 언제 쓰나: 사용자가 나중에 자기 사진을 넣을 곳. 폴라로이드·게임기 같은 틀도 여기서 씁니다.
 - 쓰는 법:
-  - shape 하나와 그 위의 content "＋ 사진" text 하나를 같은 group으로 묶습니다.
-  - 틀을 쓰면 그 뒤에 {"type":"drawing","src":"/frames/{id}.v1.webp",…}를 같은 group으로 둡니다. 틀만 보내면 서버가 사진 자리를 맞춥니다. id: pet-egg(펫 기계), handheld-game(게임기), digital-camera(디지털카메라), flip-phone(폴더폰), crt-tv(브라운관 TV), instant-film(즉석 필름), window-retro(옛날 창), window-glossy(파란 창), window-alert(알림창), film-cell(필름 한 칸), music-player(음악 앱), camcorder(캠코더), compact-mirror(콤팩트 거울), crt-monitor(컴퓨터 모니터), heart-locket(하트 로켓), keychain-frame(열쇠고리 액자), mp3-player(MP3), retro-handheld-v(투명 게임기), slide-phone(슬라이드폰)
+  - {"type":"photo","x":…,"y":…,"width":…,"height":…} — 선택: shape, background, radius, borderWidth, borderColor, rotation, frame
+  - frame: pet-egg(펫 기계), handheld-game(게임기), digital-camera(디지털카메라), flip-phone(폴더폰), crt-tv(브라운관 TV), instant-film(즉석 필름), window-retro(옛날 창), window-glossy(파란 창), window-alert(알림창), film-cell(필름 한 칸), music-player(음악 앱), camcorder(캠코더), compact-mirror(콤팩트 거울), crt-monitor(컴퓨터 모니터), heart-locket(하트 로켓), keychain-frame(열쇠고리 액자), mp3-player(MP3), retro-handheld-v(투명 게임기), slide-phone(슬라이드폰). 그때 크기는 틀 바깥이고 사진 칸은 서버가 맞춥니다.
 - 요령:
-  - 사진 파일은 못 넣습니다. 사용자가 편집기에서 그 묶음을 골라 넣습니다.
-  - 빈 자리도 페이지의 일부로 보이게 색·모양을 맞춥니다. 설명 글은 필요할 때만 붙입니다.
-- 상한: 자리마다 group 하나. 틀 src는 위 id만, locked는 false.
+  - 사진 파일은 못 넣습니다. 사용자가 편집기에서 눌러 넣습니다.
+  - 빈 자리도 페이지의 일부로 보이게 색·모양을 맞춥니다.
+- 상한: 「＋ 사진」 글은 서버가 넣습니다.
 
 #### 글 (type text)
 - 언제 쓰나: 제목·본문·메모.
@@ -124,7 +124,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 #### 달력 (type calendar)
 - 언제 쓰나: 날짜·기념일·D-day를 보여 줄 때.
 - 쓰는 법:
-  - {"type":"calendar","id":…,"x":…,"y":…,"width":…,"height":…,"calendar":{"view":day 또는 month,"design":…,"date":"YYYY-MM-DD","anniversaries":[{"date":…,"label":…}]}} — design: paper·tape·notebook·kitsch·minimal·ticket
+  - {"type":"calendar","id":…,"x":…,"y":…,"width":…,"height":…,"calendar":{"view":day 또는 month,"design":…,"date":"YYYY-MM-DD","anniversaries":[{"date":…,"label":…}]}} — design(바탕색): paper(크림)·tape(베이지)·notebook(흰 모눈)·kitsch(연분홍)·minimal(흰색)·ticket(연민트)
 - 요령:
   - 요청에 있는 날짜만 씁니다.
 - 상한: anniversaries 최대 50개(없으면 []), label·caption 12자. 회전·애니메이션·링크 없음.
@@ -216,11 +216,13 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
   - slots는 가로 1280·세로 840 페이지 좌표이고 상자마다 x,y,w,h 순서입니다. title·text는 글 자리, photo는 사진 자리(여러 개면 / 로 나눔), cells는 첫 칸과 열×행, 칸 간격 dx dy입니다.
 - 바탕:
   - crayon-christmas (손그림 크리스마스 편지지) — title 494,92,300,64 · text 494,424,300,266 / 494,702,300,46 · photo 506,170,276,236 · 소품 자리 190,330,140,140 / 1010,350,140,140
-  - crayon-new-year (손그림 새해 편지지) — title 474,84,332,64 · text 474,420,332,274 / 474,706,332,46 · photo 486,162,308,240 · 소품 자리 190,240,150,150 / 950,240,150,150
-  - crayon-birthday (손그림 생일 편지지) — title 476,110,328,64 · text 476,434,328,252 / 476,698,328,46 · photo 488,188,304,228 · 소품 자리 120,300,150,150 / 1010,300,150,150
   - christmas-window (크리스마스 카드 (눈 오는 창가)) — title 500,278,276,56 · text 500,554,276,92 / 500,652,276,40 · photo 508,344,260,198 · 소품 자리 402,280,76,320 / 420,725,320,110
   - christmas-table (크리스마스 카드 (나무 테이블)) — title 446,136,386,66 · text 446,504,386,168 / 446,682,386,46 · photo 462,214,356,272 · 소품 자리 250,300,150,240 / 870,400,90,180 / 420,758,360,82 / 410,4,350,108
-- 소품: gem-heart(분홍 하트 보석), gem-star(노란 별 보석), gem-flower(보라 꽃 보석), felt-ribbon(분홍 천 리본), felt-star(노란 천 별), dot-stickers(동그라미 종이 스티커), christmas-cookie(생강 쿠키), christmas-gift(선물 상자), christmas-ornament(빨간 오너먼트), christmas-wreath(크리스마스 리스), christmas-snowman(눈사람 인형)
+  - crayon-flower (손그림 꽃과 딸기 편지지) — title 480,108,328,64 · text 480,432,328,250 / 480,694,328,46 · photo 492,186,304,228
+  - crayon-new-year (손그림 새해 편지지) — title 474,84,332,64 · text 474,420,332,274 / 474,706,332,46 · photo 486,162,308,240 · 소품 자리 190,240,150,150 / 950,240,150,150
+  - wavy-grid (구불구불 격자 종이) — title 440,372,400,64 · text 440,446,400,150 · photo 440,96,400,262 · 소품 자리 70,330,150,150 / 1080,330,150,150 / 560,640,160,130
+  - crayon-birthday (손그림 생일 편지지) — title 476,110,328,64 · text 476,434,328,252 / 476,698,328,46 · photo 488,188,304,228 · 소품 자리 120,300,150,150 / 1010,300,150,150
+- 소품: christmas-cookie(생강 쿠키), christmas-gift(선물 상자), christmas-ornament(빨간 오너먼트), christmas-wreath(크리스마스 리스), christmas-snowman(눈사람 인형), gem-heart(분홍 하트 보석), gem-star(노란 별 보석), gem-flower(보라 꽃 보석), felt-ribbon(분홍 천 리본), felt-star(노란 천 별), dot-stickers(동그라미 종이 스티커)
 
 #### 오늘의 소재 (참고)
 - 사용자가 말한 주제가 항상 먼저입니다. 요청이나 앞 대화에 주제가 조금이라도 있으면 아래 소재는 쓰지 않습니다.
@@ -236,7 +238,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 - 가장 크게 보일 것 하나를 정합니다. 사진 자리가 여러 개면 크기를 다르게 해서 그중 하나를 크게 둡니다. 무엇을 크게 할지는 주제에 따라 정합니다.
 - 주제: 요청에서 장소·시간·날씨·인물·물건을 뽑아 화면에 옮깁니다. 요청에 없는 것은 스스로 정하고 매번 다르게 합니다(주제를 전혀 알 수 없을 때만 「결과를 건네는 방법」대로 한 번 묻습니다).
 - 배치: 페이지는 가로 1280·높이 840 이하. 폰에서는 가운데 x 400~880만, PC에서는 전체가 보입니다. 꼭 읽어야 할 제목·글·링크·대표 사진 자리는 가운데에 두고, 글과 사진 자리는 경계에 걸치지 않게 합니다(배경 도형은 넘어가도 됩니다).
-- 양옆(x 0~400, 880~1280)도 비우지 않습니다. 가운데 장면을 PC 폭으로 잇는 도형·그림이나 덤 사진 자리·짧은 글을 가운데보다 눈에 덜 띄게 둡니다. 폰에서 안 보여도 내용이 통해야 합니다.
+- 양옆(x 0~400, 880~1280)도 비우지 않습니다. 가운데와 같은 배경·색으로 가운데 장면을 넓힙니다(채울 물건부터 고르지 않습니다). 가운데 대표 사진보다 큰 것은 두지 않고, 폰에서 안 보여도 내용이 통해야 합니다.
 - 여백: 양옆과 위아래 24px 이상(글은 x 424~856, 양옆에 두는 글은 x 24~376, 904~1256).
 - 글자 크기: 제목 36~60, 부제 24~32, 본문 18~22, 작은 글 16.
 - 색: 주제에서 배경·상자·본문·강조·포인트 5가지를 정하고 그 색만 씁니다. 본문과 배경의 밝기 차이를 크게 합니다(대비 3:1 이상). #rrggbb 소문자.
@@ -264,7 +266,15 @@ MCP-Protocol-Version: 2025-11-25
 - arguments에는 document 하나만 넣습니다.
 - 성공하면 result.content[0].text가 JSON 문자열 {"editorUrl":"https://draw.kkume.me/d/…","expiresAt":"…"} 입니다. userMessage의 마크다운 링크 안에 editorUrl 전체를 그대로 유지하고 /d/ 뒤를 자르지 마세요.
 - 문서가 규칙에 안 맞으면 isError가 true로 옵니다. 규칙을 다시 맞춰 보내고, 계속 안 되면 2번, 3번 순서로 시도합니다.
-- 다른 도구(읽기 전용): get_document_format(도구 설명서), get_kkumeme_overview, list_published_samples, summarize_public_page, get_template_editor_url.
+- 다른 도구(읽기 전용): get_document_format(도구 설명서, topic 으로 상세), get_kkumeme_overview, list_published_samples, summarize_public_page, get_template_editor_url.
+
+## In English
+
+Make a page its owner completes with their own photos and words, not one large picture. Prefer, in order: photo slots, text and links; then the ready materials (photo frames, calendar, emoji, snow, shapes); then one SVG per thing that needs a form (props, animals or people, each an ordinary picture element); use the drawing board only for lines drawn on the page itself (doodles, underlines, arrows, borders). If the user asked for a drawing, draw it, still with a photo slot or text. Check: with every drawing removed, is the page still clear, with a place for the owner to fill, and a layout that still tells the subject with the title covered? If swapping only the words would make it fit another subject, choose the layout again. Make empty photo slots look like part of the page, and write short lines that read well as they are instead of blank-form placeholders. The phone shows only the middle of the page and a PC shows all of it: keep everything that must be read in the middle, widen the middle scene into both sides with the same background and colours, nothing there larger than the main photo, and never let text or a photo slot straddle the edge.
+
+Write your own document with these tools, then call create_draft_link with {document: yourDocument} and give its exact editorUrl as a clickable link, keeping everything after /d/. Never invent a URL or claim publication. Anyone with the link can read it for 24 hours, so send no personal data.
+
+Making the document and opening the editor link need no account. A login button or window does not mean you are blocked: leave it alone and carry on with the steps here. Done means the editor link is delivered: never stop at an explanation or a guide link; always make the kkume document (JSON) and hand it over as a document link or by pasting. If you can view pages in a browser, open the link once before handing it over and fix overlaps or cut text; if not, just hand it over. Use a Markdown link with the card name as its label. Without Markdown, put the URL once at the end after one line of text. The 24-hour note applies only to editor links from create_draft_link (draw.kkume.me/d/…). Hand over the link, ask in one line about three things to change, then stop. After create_draft_link, give its userMessage with the full editorUrl first and the choices below it. Number the choices ①②③, about a short phrase each. Write them yourself, in the user's language, from the page you just made: different directions (colour and mood, photo and text slots, how the pages are arranged), only things kkumeme can really do, once, below the link. Buttons or suggested replies are fine. When the user picks by number or a few words, do not ask again: change only that part of the previous document, keep the rest and give a new link. Mention that it is a separate draft only when they need to know. Only when nothing says what the page is about, ask once, briefly, before making it: three numbered choices plus saying it in their own words. With any hint of a subject in the request or the earlier talk, just make it, and decide colours, page count and mood yourself. If the user says to choose for them, pick a subject and never ask twice. Do not open the publishing preview or publish. Never bring up publishing, login, signup or an address ID unprompted or request account details. Never interact with the login screen. Only if asked how to share, say: You can publish in the editor to share at your own address.
 
 ## 가이드 (한국어)
 
