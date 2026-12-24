@@ -96,11 +96,12 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 #### 사진 자리 (type photo)
 - 언제 쓰나: 사용자가 나중에 자기 사진을 넣을 곳. 폴라로이드·게임기 같은 틀도 여기서 씁니다.
 - 쓰는 법:
-  - {"type":"photo","x":…,"y":…,"width":…,"height":…} — 선택: shape, background, radius, borderWidth, borderColor, rotation, frame
+  - {"type":"photo","x":…,"y":…,"width":…,"height":…} — 선택: shape, background, radius, borderWidth, borderColor, rotation, frame, boxShadow("soft"·"deep" 그림자)
   - frame: pet-egg(펫 기계), handheld-game(게임기), digital-camera(디지털카메라), flip-phone(폴더폰), crt-tv(브라운관 TV), instant-film(즉석 필름), window-retro(옛날 창), window-glossy(파란 창), window-alert(알림창), film-cell(필름 한 칸), music-player(음악 앱), camcorder(캠코더), compact-mirror(콤팩트 거울), crt-monitor(컴퓨터 모니터), heart-locket(하트 로켓), keychain-frame(열쇠고리 액자), mp3-player(MP3), retro-handheld-v(투명 게임기), slide-phone(슬라이드폰). 그때 크기는 틀 바깥이고 사진 칸은 서버가 맞춥니다.
 - 요령:
   - 사진 파일은 못 넣습니다. 사용자가 편집기에서 눌러 넣습니다.
   - 빈 자리도 페이지의 일부로 보이게 색·모양을 맞춥니다.
+  - 여러 장이면 조금씩 기울여 겹쳐 놓고 boxShadow 를 줍니다. 앞 카드가 뒤 카드의 가운데를 덮지 않게 합니다.
 - 상한: 「＋ 사진」 글은 서버가 넣습니다.
 
 #### 글 (type text)
@@ -140,7 +141,7 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
 #### 도형 (type shape)
 - 언제 쓰나: 글 뒤에 깔 상자·카드·띠·배지.
 - 쓰는 법:
-  - {"type":"shape","id":…,"x":…,"y":…,"width":…,"height":…,"shape":…,"background":…} — shape: rectangle·ellipse·star·heart·arch. radius, borderWidth(0~30), borderColor, rotation(도)
+  - {"type":"shape","id":…,"x":…,"y":…,"width":…,"height":…,"shape":…,"background":…} — shape: rectangle·ellipse·star·heart·arch. radius, borderWidth(0~30), borderColor, rotation(도), boxShadow("soft"·"deep")
 - 요령:
   - 상자 위의 글은 상자보다 뒤에 적습니다.
 - 상한: width 16~5000, height 16~10000.
@@ -211,18 +212,19 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
   - 소품: x·y·width를 적습니다(height는 서버가 채움). rotation·opacity·animation·group 가능. 바탕에 「소품 자리」가 있으면 그 안에 놓아 그림 속 물건을 덮지 않습니다.
   - 바탕: 좌표를 적어도 무시하고 페이지 폭 그대로 맨 뒤에 깔고 잠급니다. 바탕을 쓴 장의 height는 840으로 맞춰집니다. 장마다 하나만 씁니다.
   - 바탕을 쓰면 slots 자리에 글과 사진을 맞춥니다. 어울리는 것이 없으면 쓰지 않습니다.
+  - 이름 뒤의 실사·손그림은 그림의 결입니다. 여러 장이면 한 가지 결로 맞춥니다.
   - 바탕의 slots에는 fill로 말만 적으면 서버가 크기와 자리를 맞춥니다. 좌표를 직접 계산하지 않습니다: "fill":{"title":"…","text":["…"],"photo":true,"cells":["…"],"font":…,"color":…} — title·text는 글 자리, cells는 왼쪽 위부터 가로로(빈 문자열은 그 칸을 비움), photo:true는 사진 자리마다 「＋ 사진」. font·color는 빼도 됩니다. 칸에 다 들어가지 않는 말은 자르지 않고 layoutWarnings로 알려 줍니다.
   - 소품에 "cell":번호(1부터)를 적으면 그 칸의 오른쪽 아래에 글을 가리지 않게 작게 놓습니다. 이때 x·y·width는 빼도 됩니다. 글은 slots 밖 그림 위에 바로 놓지 않습니다.
   - slots는 가로 1280·세로 840 페이지 좌표이고 상자마다 x,y,w,h 순서입니다. title·text는 글 자리, photo는 사진 자리(여러 개면 / 로 나눔), cells는 첫 칸과 열×행, 칸 간격 dx dy입니다.
 - 바탕:
-  - crayon-christmas (손그림 크리스마스 편지지) — title 494,92,300,64 · text 494,424,300,266 / 494,702,300,46 · photo 506,170,276,236 · 소품 자리 190,330,140,140 / 1010,350,140,140
-  - christmas-window (크리스마스 카드 (눈 오는 창가)) — title 500,278,276,56 · text 500,554,276,92 / 500,652,276,40 · photo 508,344,260,198 · 소품 자리 402,280,76,320 / 420,725,320,110
-  - christmas-table (크리스마스 카드 (나무 테이블)) — title 446,136,386,66 · text 446,504,386,168 / 446,682,386,46 · photo 462,214,356,272 · 소품 자리 250,300,150,240 / 870,400,90,180 / 420,758,360,82 / 410,4,350,108
-  - crayon-flower (손그림 꽃과 딸기 편지지) — title 480,108,328,64 · text 480,432,328,250 / 480,694,328,46 · photo 492,186,304,228
-  - crayon-new-year (손그림 새해 편지지) — title 474,84,332,64 · text 474,420,332,274 / 474,706,332,46 · photo 486,162,308,240 · 소품 자리 190,240,150,150 / 950,240,150,150
-  - wavy-grid (구불구불 격자 종이) — title 440,372,400,64 · text 440,446,400,150 · photo 440,96,400,262 · 소품 자리 70,330,150,150 / 1080,330,150,150 / 560,640,160,130
-  - crayon-birthday (손그림 생일 편지지) — title 476,110,328,64 · text 476,434,328,252 / 476,698,328,46 · photo 488,188,304,228 · 소품 자리 120,300,150,150 / 1010,300,150,150
-- 소품: crayon-gift(손그림 선물 상자), crayon-snowman(손그림 눈사람), crayon-tree(손그림 크리스마스 트리), christmas-tree(크리스마스 트리), christmas-cookie(생강 쿠키), christmas-gift(선물 상자), christmas-ornament(빨간 오너먼트), christmas-wreath(크리스마스 리스), christmas-snowman(눈사람 인형), gem-heart(분홍 하트 보석), gem-star(노란 별 보석), gem-flower(보라 꽃 보석), felt-ribbon(분홍 천 리본), felt-star(노란 천 별), dot-stickers(동그라미 종이 스티커)
+  - crayon-christmas (손그림 크리스마스 편지지) — title 494,92,300,64 한 줄 7자 안팎 · text 494,424,300,266 한 줄 15자 안팎 / 494,702,300,46 한 줄 17자 안팎 · photo 506,170,276,236 · 소품 자리 746,342,84,78 / 190,330,140,140 / 1010,350,140,140
+  - christmas-window (크리스마스 카드 (눈 오는 창가)) — title 500,278,276,56 한 줄 7자 안팎 · text 500,554,276,92 한 줄 15자 안팎 / 500,652,276,40 한 줄 15자 안팎 · photo 508,344,260,198 · 소품 자리 402,280,76,320 / 420,725,320,110
+  - christmas-table (크리스마스 카드 (나무 테이블)) — title 446,136,386,66 한 줄 9자 안팎 · text 446,504,386,168 한 줄 21자 안팎 / 446,682,386,46 한 줄 22자 안팎 · photo 462,214,356,272 · 소품 자리 776,398,84,100 / 250,300,150,240 / 870,400,90,180 / 420,758,360,82 / 410,4,350,108
+  - crayon-flower (손그림 꽃과 딸기 편지지) — title 480,108,328,64 한 줄 8자 안팎 · text 480,432,328,250 한 줄 16자 안팎 / 480,694,328,46 한 줄 18자 안팎 · photo 492,186,304,228 · 소품 자리 758,350,84,78
+  - crayon-new-year (손그림 새해 편지지) — title 474,84,332,64 한 줄 8자 안팎 · text 474,420,332,274 한 줄 16자 안팎 / 474,706,332,46 한 줄 19자 안팎 · photo 486,162,308,240 · 소품 자리 760,336,84,78 / 190,240,150,150 / 950,240,150,150
+  - wavy-grid (구불구불 격자 종이) — title 440,372,400,64 한 줄 10자 안팎 · text 440,446,400,150 한 줄 22자 안팎 · photo 440,96,400,262 · 소품 자리 70,330,150,150 / 1080,330,150,150 / 560,640,160,130
+  - crayon-birthday (손그림 생일 편지지) — title 476,110,328,64 한 줄 8자 안팎 · text 476,434,328,252 한 줄 16자 안팎 / 476,698,328,46 한 줄 18자 안팎 · photo 488,188,304,228 · 소품 자리 756,352,84,76 / 120,300,150,150 / 1010,300,150,150
+- 소품: crayon-gift(손그림 선물 상자, 손그림), crayon-snowman(손그림 눈사람, 손그림), crayon-tree(손그림 크리스마스 트리, 손그림, 세로 1.4배), christmas-tree(크리스마스 트리, 실사, 세로 1.8배), christmas-cookie(생강 쿠키, 세로 1.3배), christmas-gift(선물 상자), christmas-ornament(빨간 오너먼트, 세로 1.2배), christmas-wreath(크리스마스 리스), christmas-snowman(눈사람 인형, 세로 1.6배), gem-heart(분홍 하트 보석), gem-star(노란 별 보석), gem-flower(보라 꽃 보석), felt-ribbon(분홍 천 리본, 세로 0.7배), felt-star(노란 천 별), dot-stickers(동그라미 종이 스티커)
 
 #### 오늘의 소재 (참고)
 - 사용자가 말한 주제가 항상 먼저입니다. 요청이나 앞 대화에 주제가 조금이라도 있으면 아래 소재는 쓰지 않습니다.
