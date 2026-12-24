@@ -1,4 +1,4 @@
-# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-24 00:17 KST)
+# 꾸밈미니홈피 AI 안내 — 미러 (원본 https://kkume.me/llms.txt, 복사 2026-12-24 08:46 KST)
 # 원본이 열리면 원본을 우선 사용하세요. 이 사본은 원본을 못 여는 AI를 위한 것이에요.
 # 꾸밈 · kkumeme
 
@@ -222,13 +222,13 @@ English summary: Make a mini homepage with photos, words, and stickers. Place ev
   - crayon-new-year (손그림 새해 편지지) — title 474,84,332,64 · text 474,420,332,274 / 474,706,332,46 · photo 486,162,308,240 · 소품 자리 190,240,150,150 / 950,240,150,150
   - wavy-grid (구불구불 격자 종이) — title 440,372,400,64 · text 440,446,400,150 · photo 440,96,400,262 · 소품 자리 70,330,150,150 / 1080,330,150,150 / 560,640,160,130
   - crayon-birthday (손그림 생일 편지지) — title 476,110,328,64 · text 476,434,328,252 / 476,698,328,46 · photo 488,188,304,228 · 소품 자리 120,300,150,150 / 1010,300,150,150
-- 소품: christmas-cookie(생강 쿠키), christmas-gift(선물 상자), christmas-ornament(빨간 오너먼트), christmas-wreath(크리스마스 리스), christmas-snowman(눈사람 인형), gem-heart(분홍 하트 보석), gem-star(노란 별 보석), gem-flower(보라 꽃 보석), felt-ribbon(분홍 천 리본), felt-star(노란 천 별), dot-stickers(동그라미 종이 스티커)
+- 소품: crayon-gift(손그림 선물 상자), crayon-snowman(손그림 눈사람), crayon-tree(손그림 크리스마스 트리), christmas-tree(크리스마스 트리), christmas-cookie(생강 쿠키), christmas-gift(선물 상자), christmas-ornament(빨간 오너먼트), christmas-wreath(크리스마스 리스), christmas-snowman(눈사람 인형), gem-heart(분홍 하트 보석), gem-star(노란 별 보석), gem-flower(보라 꽃 보석), felt-ribbon(분홍 천 리본), felt-star(노란 천 별), dot-stickers(동그라미 종이 스티커)
 
 #### 오늘의 소재 (참고)
 - 사용자가 말한 주제가 항상 먼저입니다. 요청이나 앞 대화에 주제가 조금이라도 있으면 아래 소재는 쓰지 않습니다.
 - 주제가 전혀 없어 만들기 전에 한 번 물을 때의 번호 후보로, 또는 링크 뒤 ①②③ 가운데 많아야 하나로만 씁니다.
 - 어울리지 않으면 쓰지 않습니다. 괄호 안 재료는 그 소재와 관련된 재료 code이며 쓰지 않아도 됩니다.
-- 크리스마스 카드 (재료: christmas-table, christmas-window, christmas-snowman, christmas-wreath, christmas-ornament, christmas-gift, christmas-cookie, crayon-christmas)
+- 크리스마스 카드 (재료: christmas-table, christmas-window, christmas-snowman, christmas-wreath, christmas-ornament, christmas-gift, christmas-cookie, crayon-christmas, christmas-tree, crayon-tree, crayon-snowman, crayon-gift)
 
 #### 직접 path (그림판으로 안 될 때만)
 - shape 요소의 "path":{"commands":[["M",x,y],["L"|"Q"|"C",…],["Z"]],"color":…,"width":…,"fill":…} — 좌표는 요소 상자 기준 0~1, 대문자 절대 명령, M은 처음 한 번. fill은 Z로 닫은 경로만. 기본 color #473026, width 3. 한 획 명령 128개·점 256개.
